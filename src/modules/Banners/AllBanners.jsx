@@ -126,6 +126,7 @@ export default function AllBanners() {
   return (
     <>
       <SectionHero
+        section="banners"
         title="Banners"
         description="Manage and organize banners"
         label="ISST · Content Management"
@@ -161,7 +162,7 @@ export default function AllBanners() {
                 width="215"
                 height="145"
                 rx="14"
-                fill="#A5B4FC"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
               />
 
               <rect
@@ -170,7 +171,7 @@ export default function AllBanners() {
                 width="193"
                 height="105"
                 rx="8"
-                fill="#C7D2FE"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               />
             </g>
 
@@ -191,7 +192,7 @@ export default function AllBanners() {
               width="218"
               height="103"
               rx="8"
-              fill="#C7D2FE"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
             />
 
             {/* Sun */}
@@ -200,12 +201,18 @@ export default function AllBanners() {
             {/* Mountain Illustration */}
             <path
               d="M49 163L105 96L150 139L185 110L267 163H49Z"
-              fill="#6366F1"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
             />
 
-            <path d="M49 163L88 126L130 163H49Z" fill="#818CF8" />
+            <path
+              d="M49 163L88 126L130 163H49Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+            />
 
-            <path d="M105 96L91 113L105 109L116 115Z" fill="#EEF2FF" />
+            <path
+              d="M105 96L91 113L105 109L116 115Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
+            />
 
             {/* Image Card Details */}
             <rect
@@ -214,10 +221,17 @@ export default function AllBanners() {
               width="90"
               height="7"
               rx="3.5"
-              fill="#A5B4FC"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
             />
 
-            <rect x="50" y="186" width="65" height="4" rx="2" fill="#E0E7FF" />
+            <rect
+              x="50"
+              y="186"
+              width="65"
+              height="4"
+              rx="2"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
+            />
 
             <rect
               x="223"
@@ -225,7 +239,7 @@ export default function AllBanners() {
               width="43"
               height="15"
               rx="5"
-              fill="#EEF2FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
             />
 
             {/* Floating Add Banner Card */}
@@ -244,12 +258,12 @@ export default function AllBanners() {
               width="44"
               height="44"
               rx="11"
-              fill="#EEF2FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
             />
 
             <path
               d="M288 151V177M275 164H301"
-              stroke="#6366F1"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               strokeWidth="4"
               strokeLinecap="round"
             />
@@ -263,15 +277,20 @@ export default function AllBanners() {
               width="34"
               height="30"
               rx="5"
-              stroke="#6366F1"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               strokeWidth="2.5"
             />
 
-            <circle cx="34" cy="38" r="3.5" fill="#818CF8" />
+            <circle
+              cx="34"
+              cy="38"
+              r="3.5"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+            />
 
             <path
               d="M24 54L35 44L43 51L50 43L58 54"
-              stroke="#6366F1"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               strokeWidth="2.5"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -280,14 +299,29 @@ export default function AllBanners() {
             {/* Decorative Sparkles */}
             <path
               d="M305 25V39M298 32H312M18 119V133M11 126H25"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
-            <circle cx="115" cy="15" r="4" fill="#A5B4FC" />
-            <circle cx="320" cy="100" r="3" fill="#C7D2FE" />
-            <circle cx="24" cy="185" r="4" fill="#A5B4FC" />
+            <circle
+              cx="115"
+              cy="15"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="320"
+              cy="100"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="24"
+              cy="185"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
           </svg>
         }
       />

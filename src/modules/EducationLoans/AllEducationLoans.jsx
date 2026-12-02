@@ -153,6 +153,7 @@ export default function AllEducationLoans() {
   return (
     <div className="space-y-6">
       <SectionHero
+        section="education-loans"
         title={tab === "categories" ? "Loan Categories" : title}
         description={
           tab === "categories"
@@ -197,7 +198,7 @@ export default function AllEducationLoans() {
                 {/* Rear Folder */}
                 <path
                   d="M72 45H145L165 65H282Q294 65 294 77V173Q294 185 282 185H72Q60 185 60 173V57Q60 45 72 45Z"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* First Financial Document */}
@@ -208,15 +209,20 @@ export default function AllEducationLoans() {
                     width="105"
                     height="140"
                     rx="10"
-                    fill="#EEF2FF"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   />
 
                   {/* Document Rupee Symbol */}
-                  <circle cx="132" cy="53" r="17" fill="#C7D2FE" />
+                  <circle
+                    cx="132"
+                    cy="53"
+                    r="17"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                  />
 
                   <path
                     d="M123 44H142M123 50H142M123 44H129C143 44 143 58 123 58L139 69"
-                    stroke="#4338CA"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                     strokeWidth="2.5"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -225,7 +231,7 @@ export default function AllEducationLoans() {
                   {/* Document Lines */}
                   <path
                     d="M96 83H169M96 96H169M96 109H155"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -244,14 +250,14 @@ export default function AllEducationLoans() {
 
                   <path
                     d="M195 46H263"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
 
                   <path
                     d="M195 61H263M195 74H251"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -263,7 +269,7 @@ export default function AllEducationLoans() {
                     width="15"
                     height="32"
                     rx="4"
-                    fill="#A5B4FC"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                   />
 
                   <rect
@@ -272,7 +278,7 @@ export default function AllEducationLoans() {
                     width="15"
                     height="43"
                     rx="4"
-                    fill="#818CF8"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                   />
 
                   <rect
@@ -281,20 +287,20 @@ export default function AllEducationLoans() {
                     width="15"
                     height="54"
                     rx="4"
-                    fill="#6366F1"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   />
                 </g>
 
                 {/* Front Folder */}
                 <path
                   d="M49 100Q50 89 63 89H291Q305 89 303 103L287 190Q285 201 272 201H70Q57 201 55 188L39 108Q38 100 49 100Z"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
 
                 {/* Folder Highlight */}
                 <path
                   d="M53 106H289"
-                  stroke="#EEF2FF"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                 />
@@ -306,7 +312,7 @@ export default function AllEducationLoans() {
                   width="125"
                   height="66"
                   rx="12"
-                  fill="#EEF2FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                 />
 
                 {/* Category Cards */}
@@ -323,7 +329,7 @@ export default function AllEducationLoans() {
                       width="46"
                       height="20"
                       rx="5"
-                      fill="#818CF8"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                     />
 
                     <path
@@ -358,7 +364,7 @@ export default function AllEducationLoans() {
                     width="19"
                     height="19"
                     rx="5"
-                    fill="#6366F1"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   />
                 ))}
 
@@ -415,7 +421,7 @@ export default function AllEducationLoans() {
                     width="78"
                     height="8"
                     rx="4"
-                    fill="#6366F1"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   />
 
                   {/* Loan Document Fields */}
@@ -427,12 +433,12 @@ export default function AllEducationLoans() {
                         width="13"
                         height="13"
                         rx="3"
-                        fill="#E0E7FF"
+                        fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
                       />
 
                       <path
                         d={`M248 ${y + 6}H307`}
-                        stroke="#A5B4FC"
+                        stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                         strokeWidth="4"
                         strokeLinecap="round"
                       />
@@ -457,7 +463,7 @@ export default function AllEducationLoans() {
                   cy="202"
                   rx="126"
                   ry="10"
-                  fill="#312E81"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #312E81), white 5%)"
                   fillOpacity="0.2"
                 />
 
@@ -465,10 +471,18 @@ export default function AllEducationLoans() {
                 <path d="M25 78L145 15L265 78H25Z" fill="#FFFFFF" />
 
                 {/* Inner Roof */}
-                <path d="M55 67L145 29L235 67H55Z" fill="#C7D2FE" />
+                <path
+                  d="M55 67L145 29L235 67H55Z"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                />
 
                 {/* Bank Rupee Emblem */}
-                <circle cx="145" cy="53" r="19" fill="#6366F1" />
+                <circle
+                  cx="145"
+                  cy="53"
+                  r="19"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                />
 
                 <path
                   d="M135 42H155
@@ -489,11 +503,17 @@ export default function AllEducationLoans() {
                   width="220"
                   height="12"
                   rx="3"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* Bank Main Structure */}
-                <rect x="48" y="90" width="194" height="84" fill="#818CF8" />
+                <rect
+                  x="48"
+                  y="90"
+                  width="194"
+                  height="84"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+                />
 
                 {/* Bank Pillars */}
                 {[58, 105, 152, 199].map((x) => (
@@ -504,7 +524,7 @@ export default function AllEducationLoans() {
                       width="32"
                       height="8"
                       rx="2"
-                      fill="#C7D2FE"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     />
 
                     <rect
@@ -513,12 +533,12 @@ export default function AllEducationLoans() {
                       width="24"
                       height="68"
                       rx="3"
-                      fill="#EEF2FF"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                     />
 
                     <path
                       d={`M${x + 7} 104V160`}
-                      stroke="#C7D2FE"
+                      stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                       strokeWidth="2"
                       strokeLinecap="round"
                     />
@@ -529,7 +549,7 @@ export default function AllEducationLoans() {
                       width="32"
                       height="8"
                       rx="2"
-                      fill="#C7D2FE"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     />
                   </g>
                 ))}
@@ -541,7 +561,7 @@ export default function AllEducationLoans() {
                   width="220"
                   height="9"
                   rx="3"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
 
                 <rect
@@ -550,7 +570,7 @@ export default function AllEducationLoans() {
                   width="240"
                   height="9"
                   rx="3"
-                  fill="#EEF2FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                 />
 
                 <rect
@@ -559,7 +579,7 @@ export default function AllEducationLoans() {
                   width="260"
                   height="8"
                   rx="3"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* Floating Graduation Cap Card */}
@@ -573,13 +593,16 @@ export default function AllEducationLoans() {
                 />
 
                 {/* Graduation Cap */}
-                <path d="M19 32L49 17L79 32L49 47Z" fill="#6366F1" />
+                <path
+                  d="M19 32L49 17L79 32L49 47Z"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                />
 
                 <path
                   d="M30 38V51
                C40 61 58 61 68 51
                V38L49 47Z"
-                  fill="#4338CA"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                 />
 
                 {/* Graduation Tassel */}
@@ -660,15 +683,30 @@ export default function AllEducationLoans() {
               d="M108 12V26M101 19H115
            M15 110V124M8 117H22
            M320 94V108M313 101H327"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             {/* Decorative Dots */}
-            <circle cx="215" cy="13" r="4" fill="#A5B4FC" />
-            <circle cx="20" cy="151" r="3" fill="#C7D2FE" />
-            <circle cx="329" cy="120" r="4" fill="#A5B4FC" />
+            <circle
+              cx="215"
+              cy="13"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="20"
+              cy="151"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="329"
+              cy="120"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
           </svg>
         }
       />

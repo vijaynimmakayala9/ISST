@@ -122,6 +122,7 @@ export default function AllScholarships() {
   return (
     <div className="space-y-6">
       <SectionHero
+        section="scholarships"
         title={tab === "categories" ? "Scholarship Categories" : title}
         description={
           tab === "categories"
@@ -164,7 +165,7 @@ export default function AllScholarships() {
                 {/* Rear Folder */}
                 <path
                   d="M72 45H145L165 65H282Q294 65 294 77V173Q294 185 282 185H72Q60 185 60 173V57Q60 45 72 45Z"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* Scholarship Document */}
@@ -175,13 +176,13 @@ export default function AllScholarships() {
                     width="105"
                     height="140"
                     rx="10"
-                    fill="#EEF2FF"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   />
 
                   {/* Document Heading */}
                   <path
                     d="M95 42H169"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
@@ -192,7 +193,7 @@ export default function AllScholarships() {
                  M95 75H155
                  M95 89H169
                  M95 103H148"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -221,13 +222,13 @@ export default function AllScholarships() {
                     width="80"
                     height="117"
                     rx="6"
-                    stroke="#C7D2FE"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     strokeWidth="2"
                   />
 
                   <path
                     d="M199 48H259"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
@@ -236,7 +237,7 @@ export default function AllScholarships() {
                     d="M199 64H259
                  M199 78H249
                  M199 92H259"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -244,17 +245,22 @@ export default function AllScholarships() {
                   {/* Certificate Ribbon */}
                   <path
                     d="M218 125L212 145L229 138L246 145L240 125Z"
-                    fill="#818CF8"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                   />
 
                   {/* Certificate Medal */}
-                  <circle cx="229" cy="119" r="17" fill="#6366F1" />
+                  <circle
+                    cx="229"
+                    cy="119"
+                    r="17"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                  />
 
                   <circle
                     cx="229"
                     cy="119"
                     r="11"
-                    stroke="#C7D2FE"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     strokeWidth="2"
                   />
                 </g>
@@ -262,13 +268,13 @@ export default function AllScholarships() {
                 {/* Front Folder */}
                 <path
                   d="M49 100Q50 89 63 89H291Q305 89 303 103L287 190Q285 201 272 201H70Q57 201 55 188L39 108Q38 100 49 100Z"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
 
                 {/* Folder Highlight */}
                 <path
                   d="M53 106H289"
-                  stroke="#EEF2FF"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                 />
@@ -280,7 +286,7 @@ export default function AllScholarships() {
                   width="125"
                   height="66"
                   rx="12"
-                  fill="#EEF2FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                 />
 
                 {/* Category Cards */}
@@ -297,7 +303,7 @@ export default function AllScholarships() {
                       width="46"
                       height="20"
                       rx="5"
-                      fill="#818CF8"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                     />
 
                     <path
@@ -332,7 +338,7 @@ export default function AllScholarships() {
                     width="19"
                     height="19"
                     rx="5"
-                    fill="#6366F1"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   />
                 ))}
 
@@ -349,7 +355,7 @@ export default function AllScholarships() {
                 {/* Award Ribbon */}
                 <path
                   d="M280 170L274 196L293 187L312 196L306 170Z"
-                  fill="#818CF8"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                 />
 
                 {/* Award Medal */}
@@ -393,14 +399,14 @@ export default function AllScholarships() {
                     width="93"
                     height="140"
                     rx="7"
-                    stroke="#C7D2FE"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     strokeWidth="2"
                   />
 
                   {/* Certificate Heading */}
                   <path
                     d="M230 48H295"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
@@ -411,7 +417,7 @@ export default function AllScholarships() {
                  M226 79H291
                  M226 93H300
                  M226 107H281"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -419,16 +425,21 @@ export default function AllScholarships() {
                   {/* Certificate Ribbon */}
                   <path
                     d="M251 139L245 162L263 154L281 162L275 139Z"
-                    fill="#818CF8"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                   />
 
-                  <circle cx="263" cy="133" r="19" fill="#6366F1" />
+                  <circle
+                    cx="263"
+                    cy="133"
+                    r="19"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                  />
 
                   <circle
                     cx="263"
                     cy="133"
                     r="13"
-                    stroke="#C7D2FE"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     strokeWidth="2"
                   />
 
@@ -447,7 +458,7 @@ export default function AllScholarships() {
                   cy="206"
                   rx="111"
                   ry="9"
-                  fill="#312E81"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #312E81), white 5%)"
                   fillOpacity="0.2"
                 />
 
@@ -536,7 +547,7 @@ export default function AllScholarships() {
                   width="106"
                   height="25"
                   rx="6"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
 
                 {/* Trophy Base Name Plate */}
@@ -546,12 +557,12 @@ export default function AllScholarships() {
                   width="60"
                   height="11"
                   rx="3"
-                  fill="#6366F1"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                 />
 
                 <path
                   d="M122 190.5H160"
-                  stroke="#E0E7FF"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                 />
@@ -567,13 +578,16 @@ export default function AllScholarships() {
                 />
 
                 {/* Graduation Cap */}
-                <path d="M19 32L49 17L79 32L49 47Z" fill="#6366F1" />
+                <path
+                  d="M19 32L49 17L79 32L49 47Z"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                />
 
                 <path
                   d="M30 38V51
                C40 61 58 61 68 51
                V38L49 47Z"
-                  fill="#4338CA"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                 />
 
                 {/* Graduation Tassel */}
@@ -656,7 +670,7 @@ export default function AllScholarships() {
               d="M108 12V26M101 19H115
            M15 110V124M8 117H22
            M320 94V108M313 101H327"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
@@ -668,9 +682,24 @@ export default function AllScholarships() {
             />
 
             {/* Decorative Dots */}
-            <circle cx="215" cy="13" r="4" fill="#A5B4FC" />
-            <circle cx="20" cy="92" r="3" fill="#C7D2FE" />
-            <circle cx="329" cy="120" r="4" fill="#A5B4FC" />
+            <circle
+              cx="215"
+              cy="13"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="20"
+              cy="92"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="329"
+              cy="120"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
           </svg>
         }
       />

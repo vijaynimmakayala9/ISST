@@ -126,6 +126,7 @@ export default function AllCourseSelections() {
   return (
     <>
       <SectionHero
+        section="course-selection"
         title="Course Selection"
         description="Manage and organize course selection"
         label="ISST · Course Management"
@@ -171,7 +172,7 @@ export default function AllCourseSelections() {
                 width="80"
                 height="7"
                 rx="3.5"
-                fill="#6366F1"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               />
 
               <rect
@@ -180,7 +181,7 @@ export default function AllCourseSelections() {
                 width="50"
                 height="4"
                 rx="2"
-                fill="#A5B4FC"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
               />
 
               {/* Course Selection Rows */}
@@ -192,7 +193,7 @@ export default function AllCourseSelections() {
                     width="86"
                     height="20"
                     rx="5"
-                    fill="#EEF2FF"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   />
 
                   <rect
@@ -201,12 +202,12 @@ export default function AllCourseSelections() {
                     width="14"
                     height="14"
                     rx="4"
-                    fill="#C7D2FE"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                   />
 
                   <path
                     d={`M229 ${y + 10}L232 ${y + 13}L237 ${y + 6}`}
-                    stroke="#4338CA"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                     strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -214,14 +215,14 @@ export default function AllCourseSelections() {
 
                   <path
                     d={`M248 ${y + 8}H297`}
-                    stroke="#818CF8"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
 
                   <path
                     d={`M248 ${y + 14}H282`}
-                    stroke="#C7D2FE"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     strokeWidth="3"
                     strokeLinecap="round"
                   />
@@ -232,7 +233,7 @@ export default function AllCourseSelections() {
             {/* Open Book Cover */}
             <path
               d="M25 90C65 74 110 77 160 101C210 77 255 74 295 90V196C245 178 205 183 160 210C115 183 75 178 25 196V90Z"
-              fill="#818CF8"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
             />
 
             {/* Left Book Page */}
@@ -244,16 +245,20 @@ export default function AllCourseSelections() {
             {/* Right Book Page */}
             <path
               d="M160 94C201 70 242 65 286 78V185C242 171 201 176 160 200V94Z"
-              fill="#EEF2FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
             />
 
             {/* Book Center Line */}
-            <path d="M160 94V200" stroke="#A5B4FC" strokeWidth="2" />
+            <path
+              d="M160 94V200"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+              strokeWidth="2"
+            />
 
             {/* Left Page Heading */}
             <path
               d="M49 97C80 88 113 92 145 108"
-              stroke="#6366F1"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               strokeWidth="6"
               strokeLinecap="round"
             />
@@ -264,7 +269,7 @@ export default function AllCourseSelections() {
            M49 131C80 122 113 126 145 142
            M49 146C80 137 113 141 145 157
            M49 161C80 152 113 156 133 168"
-              stroke="#A5B4FC"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
               strokeWidth="3.5"
               strokeLinecap="round"
             />
@@ -272,7 +277,7 @@ export default function AllCourseSelections() {
             {/* Right Page Heading */}
             <path
               d="M175 108C207 92 240 88 271 97"
-              stroke="#6366F1"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               strokeWidth="6"
               strokeLinecap="round"
             />
@@ -283,21 +288,30 @@ export default function AllCourseSelections() {
            M175 142C207 126 240 122 271 131
            M175 157C207 141 240 137 271 146
            M175 172C207 156 240 152 260 158"
-              stroke="#A5B4FC"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
               strokeWidth="3.5"
               strokeLinecap="round"
             />
 
             {/* Book Bookmark */}
-            <path d="M249 73L264 72V117L256.5 110L249 119V73Z" fill="#6366F1" />
+            <path
+              d="M249 73L264 72V117L256.5 110L249 119V73Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+            />
 
             {/* Floating Graduation Cap Card */}
             <rect x="16" y="14" width="86" height="68" rx="14" fill="#FFFFFF" />
 
             {/* Graduation Cap */}
-            <path d="M28 39L59 23L90 39L59 55L28 39Z" fill="#6366F1" />
+            <path
+              d="M28 39L59 23L90 39L59 55L28 39Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+            />
 
-            <path d="M39 45V59C49 68 69 68 79 59V45L59 55Z" fill="#4338CA" />
+            <path
+              d="M39 45V59C49 68 69 68 79 59V45L59 55Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
+            />
 
             {/* Graduation Tassel */}
             <path
@@ -319,11 +333,16 @@ export default function AllCourseSelections() {
               fill="#FFFFFF"
             />
 
-            <circle cx="300.5" cy="178.5" r="18" fill="#E0E7FF" />
+            <circle
+              cx="300.5"
+              cy="178.5"
+              r="18"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
+            />
 
             <path
               d="M291 178L298 185L311 171"
-              stroke="#4338CA"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
               strokeWidth="4"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -334,15 +353,30 @@ export default function AllCourseSelections() {
               d="M130 15V31M122 23H138
            M15 120V134M8 127H22
            M324 94V108M317 101H331"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             {/* Decorative Dots */}
-            <circle cx="174" cy="20" r="4" fill="#A5B4FC" />
-            <circle cx="15" cy="181" r="3" fill="#C7D2FE" />
-            <circle cx="190" cy="48" r="4" fill="#A5B4FC" />
+            <circle
+              cx="174"
+              cy="20"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="15"
+              cy="181"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="190"
+              cy="48"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
           </svg>
         }
       />

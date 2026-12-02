@@ -152,6 +152,7 @@ export default function AllJobs() {
   return (
     <div className="space-y-6">
       <SectionHero
+        section="jobs"
         title={tab === "categories" ? "Job Categories" : "Jobs"}
         description={
           tab === "categories"

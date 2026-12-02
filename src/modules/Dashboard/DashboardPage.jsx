@@ -1,3 +1,5 @@
+import { sectionThemes } from "../../sectionThemes";
+import SvgPaths from "../../components/common/SvgPaths";
 import SectionHero from "../../components/common/SectionHero";
 import React, { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
@@ -34,6 +36,189 @@ const sections = [
   ["placement-trainings", "Placement Trainings", BriefcaseBusiness],
   ["jobs", "Jobs", BriefcaseBusiness],
 ];
+
+const sectionPaths = {
+  "education-levels": [
+    {
+      d: "M35 100C76 94 69 57 109 48C130 43 147 49 160 27V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M18 100C60 88 62 46 104 37C127 32 144 40 160 17",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  "skill-development": [
+    {
+      d: "M32 100H58V80H83V60H109V40H135V20H160V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M18 100H46V73H72V53H98V33H124V13H160",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  "course-selection": [
+    {
+      d: "M29 100L83 64L110 76L160 40V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M33 87L83 53L110 65L160 29",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  "career-route-map": [
+    {
+      d: "M34 100C54 83 113 85 109 66C106 49 132 48 160 39V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M23 100C43 75 104 79 99 63C92 42 133 40 160 26",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  "college-selection": [
+    {
+      d: "M43 100V66L101 30L160 66V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M32 64L101 21L160 57M62 100V72M88 100V58M114 100V58M140 100V72",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  banners: [
+    {
+      d: "M26 100L76 64L101 78L133 50L160 70V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M30 86L76 55L101 69L133 41L160 61",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  scholarships: [
+    {
+      d: "M58 100C62 61 92 34 131 34H160V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M43 100C47 54 84 20 131 20H160M72 100C75 70 99 49 131 49H160",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  "entrance-exams": [
+    {
+      d: "M49 100L81 70L107 82L160 29V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M41 86L81 59L107 71L160 18",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  "education-loans": [
+    {
+      d: "M35 100C76 89 121 61 160 53V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M25 100C60 85 111 53 160 42M50 100C96 90 128 72 160 66",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  admissions: [
+    {
+      d: "M49 100V60A39 39 0 0 1 127 60V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M37 100V60A51 51 0 0 1 139 60V100M62 100V60A26 26 0 0 1 114 60V100",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  "placement-trainings": [
+    {
+      d: "M40 100L96 42L114 61L143 30L160 47V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M28 100L96 29L114 48L143 17L160 34",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+  jobs: [
+    {
+      d: "M28 100L59 76L91 84L121 54L160 37V100Z",
+      fill: "currentColor",
+      fillOpacity: 0.12,
+    },
+    {
+      d: "M24 89L59 64L91 73L121 43L160 26",
+      stroke: "currentColor",
+      strokeOpacity: 0.19,
+      strokeWidth: 2,
+      strokeLinejoin: "round",
+      strokeLinecap: "round",
+    },
+  ],
+};
 
 export default function Dashboard() {
   const { session } = useAuth();
@@ -240,15 +425,25 @@ export default function Dashboard() {
           <Link
             key={key}
             to={`/admin/${key}`}
-            className="panel transition hover:border-indigo-500 hover:shadow-md focus-visible:outline-indigo-500"
+            className={`group relative isolate min-w-0 overflow-hidden rounded-2xl border bg-gradient-to-br p-5 text-slate-900 shadow-sm transition hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 sm:p-6 ${sectionThemes[key].card}`}
           >
+            <SvgPaths
+              paths={sectionPaths[key]}
+              className={`pointer-events-none absolute bottom-0 right-0 -z-10 h-24 w-36 sm:h-28 sm:w-44 ${sectionThemes[key].accent}`}
+            />
             <div className="flex items-center justify-between">
-              <span className="rounded-xl bg-indigo-50 p-3 text-indigo-700">
+              <span
+                className={`rounded-xl bg-white/80 p-3 shadow-sm ${sectionThemes[key].accent}`}
+              >
                 <Icon size={22} />
               </span>
-              <ArrowUpRight size={18} className="text-indigo-500" />
+              <ArrowUpRight
+                size={18}
+                aria-hidden="true"
+                className={`transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 ${sectionThemes[key].accent}`}
+              />
             </div>
-            <h2 className="mt-4 text-sm font-semibold text-indigo-950">
+            <h2 className="mt-4 text-sm font-semibold text-slate-700">
               {title}
             </h2>
             <p className="mt-1 text-3xl font-bold tabular-nums">

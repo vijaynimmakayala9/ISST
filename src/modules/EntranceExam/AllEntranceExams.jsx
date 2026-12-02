@@ -153,6 +153,7 @@ export default function AllEntranceExams() {
   return (
     <div className="space-y-6">
       <SectionHero
+        section="entrance-exams"
         title={tab === "categories" ? "Exam Categories" : title}
         description={
           tab === "categories"
@@ -197,7 +198,7 @@ export default function AllEntranceExams() {
                 {/* Rear Folder */}
                 <path
                   d="M72 45H145L165 65H282Q294 65 294 77V173Q294 185 282 185H72Q60 185 60 173V57Q60 45 72 45Z"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* First Question Paper */}
@@ -208,13 +209,13 @@ export default function AllEntranceExams() {
                     width="105"
                     height="140"
                     rx="10"
-                    fill="#EEF2FF"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   />
 
                   {/* Paper Heading */}
                   <path
                     d="M95 41H169"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
@@ -226,15 +227,20 @@ export default function AllEntranceExams() {
                         cx="101"
                         cy={y}
                         r="5"
-                        stroke="#818CF8"
+                        stroke="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                         strokeWidth="2"
                       />
 
-                      <circle cx="101" cy={y} r="2.5" fill="#6366F1" />
+                      <circle
+                        cx="101"
+                        cy={y}
+                        r="2.5"
+                        fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                      />
 
                       <path
                         d={`M114 ${y}H169`}
-                        stroke="#A5B4FC"
+                        stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                         strokeWidth="4"
                         strokeLinecap="round"
                       />
@@ -255,14 +261,14 @@ export default function AllEntranceExams() {
 
                   <path
                     d="M195 46H263"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
 
                   <path
                     d="M195 61H263M195 74H251M195 87H263"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -283,7 +289,7 @@ export default function AllEntranceExams() {
                       width="16"
                       height="15"
                       rx="4"
-                      fill="#C7D2FE"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     />
                   ))}
                 </g>
@@ -291,13 +297,13 @@ export default function AllEntranceExams() {
                 {/* Front Folder */}
                 <path
                   d="M49 100Q50 89 63 89H291Q305 89 303 103L287 190Q285 201 272 201H70Q57 201 55 188L39 108Q38 100 49 100Z"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
 
                 {/* Folder Highlight */}
                 <path
                   d="M53 106H289"
-                  stroke="#EEF2FF"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                 />
@@ -309,7 +315,7 @@ export default function AllEntranceExams() {
                   width="125"
                   height="66"
                   rx="12"
-                  fill="#EEF2FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                 />
 
                 {/* Category Cards */}
@@ -326,7 +332,7 @@ export default function AllEntranceExams() {
                       width="46"
                       height="20"
                       rx="5"
-                      fill="#818CF8"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                     />
 
                     <path
@@ -361,7 +367,7 @@ export default function AllEntranceExams() {
                     width="19"
                     height="19"
                     rx="5"
-                    fill="#6366F1"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   />
                 ))}
 
@@ -381,12 +387,12 @@ export default function AllEntranceExams() {
                   width="43"
                   height="46"
                   rx="7"
-                  fill="#EEF2FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                 />
 
                 <path
                   d="M283 160H309M283 170H304M283 180H309"
-                  stroke="#6366F1"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   strokeWidth="3.5"
                   strokeLinecap="round"
                 />
@@ -404,7 +410,7 @@ export default function AllEntranceExams() {
                   width="177"
                   height="181"
                   rx="15"
-                  fill="#312E81"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #312E81), white 5%)"
                   fillOpacity="0.2"
                   transform="rotate(8 175 114)"
                 />
@@ -416,7 +422,7 @@ export default function AllEntranceExams() {
                   width="175"
                   height="184"
                   rx="15"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* Exam Paper */}
@@ -436,10 +442,15 @@ export default function AllEntranceExams() {
                   width="73"
                   height="26"
                   rx="8"
-                  fill="#6366F1"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                 />
 
-                <circle cx="164.5" cy="24" r="4" fill="#C7D2FE" />
+                <circle
+                  cx="164.5"
+                  cy="24"
+                  r="4"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                />
 
                 {/* Exam Paper Heading */}
                 <rect
@@ -448,7 +459,7 @@ export default function AllEntranceExams() {
                   width="123"
                   height="8"
                   rx="4"
-                  fill="#6366F1"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                 />
 
                 <rect
@@ -457,7 +468,7 @@ export default function AllEntranceExams() {
                   width="79"
                   height="4"
                   rx="2"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* Multiple Choice Questions */}
@@ -470,7 +481,7 @@ export default function AllEntranceExams() {
                       width="128"
                       height="22"
                       rx="5"
-                      fill="#EEF2FF"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                     />
 
                     {/* Answer Options */}
@@ -480,12 +491,17 @@ export default function AllEntranceExams() {
                           cx={x}
                           cy={y + 11}
                           r="5"
-                          stroke="#818CF8"
+                          stroke="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                           strokeWidth="1.5"
                         />
 
                         {optionIndex === index % 3 && (
-                          <circle cx={x} cy={y + 11} r="2.8" fill="#4338CA" />
+                          <circle
+                            cx={x}
+                            cy={y + 11}
+                            r="2.8"
+                            fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
+                          />
                         )}
                       </g>
                     ))}
@@ -493,14 +509,14 @@ export default function AllEntranceExams() {
                     {/* Question Text Lines */}
                     <path
                       d={`M157 ${y + 8}H217`}
-                      stroke="#A5B4FC"
+                      stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                       strokeWidth="3.5"
                       strokeLinecap="round"
                     />
 
                     <path
                       d={`M157 ${y + 15}H201`}
-                      stroke="#C7D2FE"
+                      stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                       strokeWidth="3"
                       strokeLinecap="round"
                     />
@@ -532,13 +548,22 @@ export default function AllEntranceExams() {
                   />
 
                   {/* Pencil Metal Ring */}
-                  <rect x="32" y="42" width="25" height="10" fill="#C7D2FE" />
+                  <rect
+                    x="32"
+                    y="42"
+                    width="25"
+                    height="10"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                  />
 
                   {/* Pencil Tip */}
                   <path d="M32 174H57L44.5 201Z" fill="#FDE68A" />
 
                   {/* Pencil Lead */}
-                  <path d="M40 191H49L44.5 201Z" fill="#312E81" />
+                  <path
+                    d="M40 191H49L44.5 201Z"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #312E81), white 5%)"
+                  />
                 </g>
 
                 {/* Floating Stopwatch Card */}
@@ -558,20 +583,30 @@ export default function AllEntranceExams() {
                   width="17"
                   height="9"
                   rx="3"
-                  fill="#6366F1"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                 />
 
                 <path
                   d="M307 139L312 134"
-                  stroke="#6366F1"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   strokeWidth="4"
                   strokeLinecap="round"
                 />
 
                 {/* Stopwatch Body */}
-                <circle cx="286.5" cy="166" r="29" fill="#C7D2FE" />
+                <circle
+                  cx="286.5"
+                  cy="166"
+                  r="29"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                />
 
-                <circle cx="286.5" cy="166" r="23" fill="#EEF2FF" />
+                <circle
+                  cx="286.5"
+                  cy="166"
+                  r="23"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
+                />
 
                 {/* Clock Indicators */}
                 <path
@@ -579,7 +614,7 @@ export default function AllEntranceExams() {
                M286.5 182V186
                M266.5 166H270.5
                M302.5 166H306.5"
-                  stroke="#818CF8"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                   strokeWidth="2.5"
                   strokeLinecap="round"
                 />
@@ -587,13 +622,18 @@ export default function AllEntranceExams() {
                 {/* Clock Hands */}
                 <path
                   d="M286.5 153V166L299 173"
-                  stroke="#4338CA"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
 
-                <circle cx="286.5" cy="166" r="3.5" fill="#6366F1" />
+                <circle
+                  cx="286.5"
+                  cy="166"
+                  r="3.5"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                />
 
                 {/* Floating Exam Completion Card */}
                 <rect
@@ -624,15 +664,30 @@ export default function AllEntranceExams() {
               d="M108 12V26M101 19H115
            M15 110V124M8 117H22
            M320 94V108M313 101H327"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             {/* Decorative Dots */}
-            <circle cx="215" cy="13" r="4" fill="#A5B4FC" />
-            <circle cx="20" cy="151" r="3" fill="#C7D2FE" />
-            <circle cx="329" cy="120" r="4" fill="#A5B4FC" />
+            <circle
+              cx="215"
+              cy="13"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="20"
+              cy="151"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="329"
+              cy="120"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
           </svg>
         }
       />

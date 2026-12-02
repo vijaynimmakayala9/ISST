@@ -126,6 +126,7 @@ export default function AllColleges() {
   return (
     <>
       <SectionHero
+        section="college-selection"
         title="College Selection"
         description="Manage and organize college selection"
         label="ISST · College Management"
@@ -159,7 +160,7 @@ export default function AllColleges() {
               cy="202"
               rx="145"
               ry="10"
-              fill="#312E81"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #312E81), white 5%)"
               fillOpacity="0.2"
             />
 
@@ -170,11 +171,14 @@ export default function AllColleges() {
               width="100"
               height="88"
               rx="3"
-              fill="#C7D2FE"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
             />
 
             {/* Left Building Roof */}
-            <path d="M27 100L85 64L143 100H27Z" fill="#A5B4FC" />
+            <path
+              d="M27 100L85 64L143 100H27Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
 
             {/* Right College Building */}
             <rect
@@ -183,11 +187,14 @@ export default function AllColleges() {
               width="100"
               height="88"
               rx="3"
-              fill="#C7D2FE"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
             />
 
             {/* Right Building Roof */}
-            <path d="M197 100L255 64L313 100H197Z" fill="#A5B4FC" />
+            <path
+              d="M197 100L255 64L313 100H197Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
 
             {/* Side Building Windows */}
             {[48, 76, 104, 218, 246, 274].map((x) =>
@@ -199,13 +206,13 @@ export default function AllColleges() {
                     width="19"
                     height="25"
                     rx="3"
-                    fill="#818CF8"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                   />
 
                   <path
                     d={`M${x + 9.5} ${y}V${y + 25}
                   M${x} ${y + 12.5}H${x + 19}`}
-                    stroke="#E0E7FF"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
                     strokeWidth="1.5"
                   />
                 </g>
@@ -213,13 +220,22 @@ export default function AllColleges() {
             )}
 
             {/* Main College Building */}
-            <rect x="121" y="64" width="98" height="124" fill="#EEF2FF" />
+            <rect
+              x="121"
+              y="64"
+              width="98"
+              height="124"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
+            />
 
             {/* Main Building Roof */}
             <path d="M109 64L170 20L231 64H109Z" fill="#FFFFFF" />
 
             {/* Inner Roof Decoration */}
-            <path d="M133 56L170 30L207 56H133Z" fill="#C7D2FE" />
+            <path
+              d="M133 56L170 30L207 56H133Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
 
             {/* College Flag */}
             <path
@@ -232,13 +248,18 @@ export default function AllColleges() {
             <path d="M170 3L196 9L170 16V3Z" fill="#FDE68A" />
 
             {/* College Clock */}
-            <circle cx="170" cy="82" r="15" fill="#C7D2FE" />
+            <circle
+              cx="170"
+              cy="82"
+              r="15"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
 
             <circle cx="170" cy="82" r="11" fill="#FFFFFF" />
 
             <path
               d="M170 75V82L176 86"
-              stroke="#4338CA"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -251,7 +272,7 @@ export default function AllColleges() {
               width="106"
               height="7"
               rx="2"
-              fill="#A5B4FC"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
             />
 
             {/* College Pillars */}
@@ -263,7 +284,7 @@ export default function AllColleges() {
                   width="16"
                   height="6"
                   rx="2"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
 
                 <rect
@@ -281,7 +302,7 @@ export default function AllColleges() {
                   width="16"
                   height="8"
                   rx="2"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
               </g>
             ))}
@@ -291,7 +312,7 @@ export default function AllColleges() {
               d="M148 188V143
            C148 114 192 114 192 143
            V188H148Z"
-              fill="#6366F1"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
             />
 
             {/* Entrance Door */}
@@ -299,19 +320,37 @@ export default function AllColleges() {
               d="M154 188V145
            C154 123 186 123 186 145
            V188H154Z"
-              fill="#4338CA"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
             />
 
-            <path d="M170 132V188" stroke="#A5B4FC" strokeWidth="2" />
+            <path
+              d="M170 132V188"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+              strokeWidth="2"
+            />
 
             {/* Door Handles */}
             <circle cx="164" cy="163" r="2" fill="#FDE68A" />
             <circle cx="176" cy="163" r="2" fill="#FDE68A" />
 
             {/* College Staircase */}
-            <rect x="35" y="188" width="270" height="7" rx="3" fill="#A5B4FC" />
+            <rect
+              x="35"
+              y="188"
+              width="270"
+              height="7"
+              rx="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
 
-            <rect x="25" y="195" width="290" height="7" rx="3" fill="#C7D2FE" />
+            <rect
+              x="25"
+              y="195"
+              width="290"
+              height="7"
+              rx="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
 
             <rect
               x="15"
@@ -319,7 +358,7 @@ export default function AllColleges() {
               width="310"
               height="5"
               rx="2.5"
-              fill="#E0E7FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
             />
 
             {/* Campus Trees */}
@@ -327,16 +366,34 @@ export default function AllColleges() {
               <g key={x}>
                 <path
                   d={`M${x} 185V140`}
-                  stroke="#C7D2FE"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                   strokeWidth="5"
                   strokeLinecap="round"
                 />
 
-                <ellipse cx={x} cy="138" rx="15" ry="28" fill="#818CF8" />
+                <ellipse
+                  cx={x}
+                  cy="138"
+                  rx="15"
+                  ry="28"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+                />
 
-                <ellipse cx={x - 5} cy="132" rx="10" ry="21" fill="#A5B4FC" />
+                <ellipse
+                  cx={x - 5}
+                  cy="132"
+                  rx="10"
+                  ry="21"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+                />
 
-                <ellipse cx={x + 6} cy="142" rx="10" ry="19" fill="#C7D2FE" />
+                <ellipse
+                  cx={x + 6}
+                  cy="142"
+                  rx="10"
+                  ry="19"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                />
               </g>
             ))}
 
@@ -344,13 +401,16 @@ export default function AllColleges() {
             <rect x="10" y="10" width="82" height="64" rx="14" fill="#FFFFFF" />
 
             {/* Graduation Cap */}
-            <path d="M21 34L51 19L81 34L51 49L21 34Z" fill="#6366F1" />
+            <path
+              d="M21 34L51 19L81 34L51 49L21 34Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+            />
 
             <path
               d="M32 40V54
            C42 64 60 64 70 54
            V40L51 49Z"
-              fill="#4338CA"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
             />
 
             {/* Graduation Tassel */}
@@ -367,7 +427,14 @@ export default function AllColleges() {
             <rect x="252" y="8" width="76" height="94" rx="12" fill="#FFFFFF" />
 
             {/* Checklist Heading */}
-            <rect x="264" y="19" width="52" height="6" rx="3" fill="#6366F1" />
+            <rect
+              x="264"
+              y="19"
+              width="52"
+              height="6"
+              rx="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+            />
 
             {/* Checklist Items */}
             {[35, 55, 75].map((y) => (
@@ -378,12 +445,12 @@ export default function AllColleges() {
                   width="16"
                   height="16"
                   rx="4"
-                  fill="#E0E7FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
                 />
 
                 <path
                   d={`M267 ${y + 8}L270 ${y + 11}L276 ${y + 4}`}
-                  stroke="#4338CA"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -391,14 +458,14 @@ export default function AllColleges() {
 
                 <path
                   d={`M286 ${y + 5}H315`}
-                  stroke="#818CF8"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                   strokeWidth="4"
                   strokeLinecap="round"
                 />
 
                 <path
                   d={`M286 ${y + 12}H307`}
-                  stroke="#C7D2FE"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                 />
@@ -410,15 +477,30 @@ export default function AllColleges() {
               d="M108 15V29M101 22H115
            M235 24V38M228 31H242
            M12 88V102M5 95H19"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             {/* Decorative Dots */}
-            <circle cx="108" cy="48" r="4" fill="#A5B4FC" />
-            <circle cx="223" cy="12" r="3" fill="#C7D2FE" />
-            <circle cx="329" cy="112" r="4" fill="#A5B4FC" />
+            <circle
+              cx="108"
+              cy="48"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="223"
+              cy="12"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="329"
+              cy="112"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
           </svg>
         }
       />

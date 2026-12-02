@@ -153,6 +153,7 @@ export default function AllPlacementTrainings() {
   return (
     <div className="space-y-6">
       <SectionHero
+        section="placement-trainings"
         title={tab === "categories" ? "Placement Categories" : title}
         description={
           tab === "categories"
@@ -197,7 +198,7 @@ export default function AllPlacementTrainings() {
                 {/* Rear Folder */}
                 <path
                   d="M72 45H145L165 65H282Q294 65 294 77V173Q294 185 282 185H72Q60 185 60 173V57Q60 45 72 45Z"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* Professional Resume Document */}
@@ -208,27 +209,40 @@ export default function AllPlacementTrainings() {
                     width="105"
                     height="140"
                     rx="10"
-                    fill="#EEF2FF"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   />
 
                   {/* Profile Avatar */}
-                  <circle cx="104" cy="49" r="15" fill="#C7D2FE" />
+                  <circle
+                    cx="104"
+                    cy="49"
+                    r="15"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                  />
 
-                  <circle cx="104" cy="44" r="5" fill="#6366F1" />
+                  <circle
+                    cx="104"
+                    cy="44"
+                    r="5"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                  />
 
-                  <path d="M94 59C94 47 114 47 114 59Z" fill="#818CF8" />
+                  <path
+                    d="M94 59C94 47 114 47 114 59Z"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+                  />
 
                   {/* Resume Heading */}
                   <path
                     d="M126 44H170"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="5"
                     strokeLinecap="round"
                   />
 
                   <path
                     d="M126 55H158"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="3"
                     strokeLinecap="round"
                   />
@@ -239,7 +253,7 @@ export default function AllPlacementTrainings() {
                  M95 94H169
                  M95 108H155
                  M95 122H169"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -258,7 +272,7 @@ export default function AllPlacementTrainings() {
 
                   <path
                     d="M195 46H263"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
@@ -272,12 +286,12 @@ export default function AllPlacementTrainings() {
                         width="14"
                         height="14"
                         rx="4"
-                        fill="#E0E7FF"
+                        fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
                       />
 
                       <path
                         d={`M198 ${y + 7}L201 ${y + 10}L206 ${y + 4}`}
-                        stroke="#4338CA"
+                        stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                         strokeWidth="2"
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -285,7 +299,7 @@ export default function AllPlacementTrainings() {
 
                       <path
                         d={`M217 ${y + 7}H263`}
-                        stroke="#A5B4FC"
+                        stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                         strokeWidth="4"
                         strokeLinecap="round"
                       />
@@ -296,13 +310,13 @@ export default function AllPlacementTrainings() {
                 {/* Front Folder */}
                 <path
                   d="M49 100Q50 89 63 89H291Q305 89 303 103L287 190Q285 201 272 201H70Q57 201 55 188L39 108Q38 100 49 100Z"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
 
                 {/* Folder Highlight */}
                 <path
                   d="M53 106H289"
-                  stroke="#EEF2FF"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                 />
@@ -314,7 +328,7 @@ export default function AllPlacementTrainings() {
                   width="125"
                   height="66"
                   rx="12"
-                  fill="#EEF2FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                 />
 
                 {/* Category Cards */}
@@ -331,7 +345,7 @@ export default function AllPlacementTrainings() {
                       width="46"
                       height="20"
                       rx="5"
-                      fill="#818CF8"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                     />
 
                     <path
@@ -366,7 +380,7 @@ export default function AllPlacementTrainings() {
                     width="19"
                     height="19"
                     rx="5"
-                    fill="#6366F1"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   />
                 ))}
 
@@ -386,13 +400,13 @@ export default function AllPlacementTrainings() {
                   width="54"
                   height="54"
                   rx="12"
-                  fill="#EEF2FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                 />
 
                 {/* Briefcase Handle */}
                 <path
                   d="M283 160V152H303V160"
-                  stroke="#4338CA"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -405,10 +419,14 @@ export default function AllPlacementTrainings() {
                   width="42"
                   height="29"
                   rx="6"
-                  fill="#6366F1"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                 />
 
-                <path d="M272 172H314" stroke="#C7D2FE" strokeWidth="2" />
+                <path
+                  d="M272 172H314"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                  strokeWidth="2"
+                />
 
                 <rect
                   x="289"
@@ -437,23 +455,36 @@ export default function AllPlacementTrainings() {
                   />
 
                   {/* Profile Avatar */}
-                  <circle cx="49" cy="52" r="19" fill="#E0E7FF" />
+                  <circle
+                    cx="49"
+                    cy="52"
+                    r="19"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
+                  />
 
-                  <circle cx="49" cy="46" r="7" fill="#818CF8" />
+                  <circle
+                    cx="49"
+                    cy="46"
+                    r="7"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+                  />
 
-                  <path d="M36 65C36 48 62 48 62 65Z" fill="#818CF8" />
+                  <path
+                    d="M36 65C36 48 62 48 62 65Z"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+                  />
 
                   {/* Profile Information */}
                   <path
                     d="M78 45H138"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
 
                   <path
                     d="M78 58H125"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -465,7 +496,7 @@ export default function AllPlacementTrainings() {
                  M34 113H138
                  M34 127H116
                  M34 141H138"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -479,7 +510,7 @@ export default function AllPlacementTrainings() {
                       width="28"
                       height="13"
                       rx="4"
-                      fill="#C7D2FE"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     />
                   ))}
                 </g>
@@ -491,13 +522,13 @@ export default function AllPlacementTrainings() {
                   width="141"
                   height="106"
                   rx="14"
-                  fill="#EEF2FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                 />
 
                 {/* Chart Heading */}
                 <path
                   d="M199 25H262"
-                  stroke="#6366F1"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   strokeWidth="6"
                   strokeLinecap="round"
                 />
@@ -508,7 +539,7 @@ export default function AllPlacementTrainings() {
                M199 64H312
                M199 82H312
                M199 100H312"
-                  stroke="#C7D2FE"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                   strokeWidth="1.5"
                 />
 
@@ -533,7 +564,7 @@ export default function AllPlacementTrainings() {
                 {/* Growth Arrow */}
                 <path
                   d="M205 67L234 53L263 58L302 28"
-                  stroke="#4338CA"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -541,7 +572,7 @@ export default function AllPlacementTrainings() {
 
                 <path
                   d="M289 28H302V41"
-                  stroke="#4338CA"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -553,7 +584,7 @@ export default function AllPlacementTrainings() {
                   cy="206"
                   rx="120"
                   ry="9"
-                  fill="#312E81"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #312E81), white 5%)"
                   fillOpacity="0.2"
                 />
 
@@ -564,7 +595,7 @@ export default function AllPlacementTrainings() {
                   width="83"
                   height="47"
                   rx="12"
-                  stroke="#C7D2FE"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                   strokeWidth="10"
                 />
 
@@ -575,27 +606,39 @@ export default function AllPlacementTrainings() {
                   width="226"
                   height="94"
                   rx="15"
-                  fill="#818CF8"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                 />
 
                 {/* Briefcase Upper Section */}
                 <path
                   d="M57 124C57 115.7 63.7 109 72 109H268C276.3 109 283 115.7 283 124V150H57V124Z"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
 
                 {/* Briefcase Upper Highlight */}
                 <path
                   d="M70 117H270"
-                  stroke="#EEF2FF"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                 />
 
                 {/* Briefcase Vertical Straps */}
-                <rect x="90" y="109" width="13" height="94" fill="#A5B4FC" />
+                <rect
+                  x="90"
+                  y="109"
+                  width="13"
+                  height="94"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+                />
 
-                <rect x="237" y="109" width="13" height="94" fill="#A5B4FC" />
+                <rect
+                  x="237"
+                  y="109"
+                  width="13"
+                  height="94"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+                />
 
                 {/* Briefcase Center Lock */}
                 <rect
@@ -604,7 +647,7 @@ export default function AllPlacementTrainings() {
                   width="34"
                   height="27"
                   rx="6"
-                  fill="#4338CA"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                 />
 
                 <rect
@@ -621,7 +664,7 @@ export default function AllPlacementTrainings() {
                 {/* Briefcase Bottom Detail */}
                 <path
                   d="M72 191H269"
-                  stroke="#C7D2FE"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                   strokeOpacity="0.6"
                   strokeWidth="2"
                   strokeLinecap="round"
@@ -660,11 +703,29 @@ export default function AllPlacementTrainings() {
                 />
 
                 {/* Interview Chat Bubble */}
-                <path d="M21 152H60V177H43L34 186V177H21V152Z" fill="#E0E7FF" />
+                <path
+                  d="M21 152H60V177H43L34 186V177H21V152Z"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
+                />
 
-                <circle cx="30" cy="164" r="3" fill="#6366F1" />
-                <circle cx="40" cy="164" r="3" fill="#6366F1" />
-                <circle cx="50" cy="164" r="3" fill="#6366F1" />
+                <circle
+                  cx="30"
+                  cy="164"
+                  r="3"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                />
+                <circle
+                  cx="40"
+                  cy="164"
+                  r="3"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                />
+                <circle
+                  cx="50"
+                  cy="164"
+                  r="3"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                />
               </>
             )}
 
@@ -673,15 +734,30 @@ export default function AllPlacementTrainings() {
               d="M165 12V26M158 19H172
            M10 110V124M3 117H17
            M320 124V134M315 129H325"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             {/* Decorative Dots */}
-            <circle cx="160" cy="51" r="4" fill="#A5B4FC" />
-            <circle cx="15" cy="95" r="3" fill="#C7D2FE" />
-            <circle cx="330" cy="8" r="4" fill="#A5B4FC" />
+            <circle
+              cx="160"
+              cy="51"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="15"
+              cy="95"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="330"
+              cy="8"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
           </svg>
         }
       />

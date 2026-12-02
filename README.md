@@ -237,3 +237,5 @@ Admin pages use `src/components/common/SectionHero.jsx`. Pass the title and desc
   onAction={openJobEditor}
 />
 ```
+
+The dashboard cards, matching section and category heroes, and sidebar badges share their colors through `src/sectionThemes.js`. Pass the dashboard section key to `SectionHero` using its `section` prop.

@@ -126,6 +126,7 @@ export default function AllCareerRoutes() {
   return (
     <>
       <SectionHero
+        section="career-route-map"
         title="Career Route Map"
         description="Manage and organize career route map"
         label="ISST · Career Management"
@@ -156,18 +157,27 @@ export default function AllCareerRoutes() {
             {/* Folded Road Map Shadow */}
             <path
               d="M30 65L115 40L205 65L295 40V182L205 207L115 182L30 207Z"
-              fill="#312E81"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #312E81), white 5%)"
               fillOpacity="0.2"
             />
 
             {/* Left Map Panel */}
-            <path d="M25 57L110 32V174L25 199V57Z" fill="#EEF2FF" />
+            <path
+              d="M25 57L110 32V174L25 199V57Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
+            />
 
             {/* Center Map Panel */}
-            <path d="M110 32L200 57V199L110 174V32Z" fill="#C7D2FE" />
+            <path
+              d="M110 32L200 57V199L110 174V32Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
 
             {/* Right Map Panel */}
-            <path d="M200 57L290 32V174L200 199V57Z" fill="#EEF2FF" />
+            <path
+              d="M200 57L290 32V174L200 199V57Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
+            />
 
             {/* Decorative Map Grid */}
             <path
@@ -180,7 +190,7 @@ export default function AllCareerRoutes() {
            M215 86L275 69
            M215 116L275 99
            M215 146L275 129"
-              stroke="#A5B4FC"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
               strokeWidth="2"
               strokeOpacity="0.55"
               strokeLinecap="round"
@@ -193,7 +203,7 @@ export default function AllCareerRoutes() {
            C140 94 123 156 170 153
            C218 150 190 95 230 85
            C245 80 250 65 266 62"
-              stroke="#A5B4FC"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
               strokeWidth="17"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -206,7 +216,7 @@ export default function AllCareerRoutes() {
            C140 94 123 156 170 153
            C218 150 190 95 230 85
            C245 80 250 65 266 62"
-              stroke="#4338CA"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
               strokeWidth="3.5"
               strokeDasharray="6 8"
               strokeLinecap="round"
@@ -218,7 +228,7 @@ export default function AllCareerRoutes() {
               cx="48"
               cy="165"
               r="12"
-              fill="#6366F1"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               stroke="white"
               strokeWidth="3"
             />
@@ -230,7 +240,7 @@ export default function AllCareerRoutes() {
               cx="100"
               cy="96"
               r="12"
-              fill="#6366F1"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               stroke="white"
               strokeWidth="3"
             />
@@ -248,7 +258,7 @@ export default function AllCareerRoutes() {
               cx="170"
               cy="153"
               r="12"
-              fill="#6366F1"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               stroke="white"
               strokeWidth="3"
             />
@@ -266,7 +276,7 @@ export default function AllCareerRoutes() {
               cx="230"
               cy="85"
               r="11"
-              fill="#818CF8"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
               stroke="white"
               strokeWidth="3"
             />
@@ -277,7 +287,7 @@ export default function AllCareerRoutes() {
            C246 19 286 19 286 46
            C286 63 266 82 266 82
            C266 82 246 63 246 46Z"
-              fill="#4338CA"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
               stroke="white"
               strokeWidth="3"
             />
@@ -288,13 +298,16 @@ export default function AllCareerRoutes() {
             <rect x="10" y="10" width="78" height="63" rx="13" fill="#FFFFFF" />
 
             {/* Graduation Cap */}
-            <path d="M19 32L49 17L79 32L49 47L19 32Z" fill="#6366F1" />
+            <path
+              d="M19 32L49 17L79 32L49 47L19 32Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+            />
 
             <path
               d="M30 38V51
            C40 61 58 61 68 51
            V38L49 47Z"
-              fill="#4338CA"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
             />
 
             {/* Graduation Tassel */}
@@ -323,13 +336,13 @@ export default function AllCareerRoutes() {
               width="52"
               height="49"
               rx="10"
-              fill="#EEF2FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
             />
 
             {/* Briefcase Handle */}
             <path
               d="M284 162V155H302V162"
-              stroke="#4338CA"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
               strokeWidth="3"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -342,10 +355,14 @@ export default function AllCareerRoutes() {
               width="40"
               height="28"
               rx="5"
-              fill="#6366F1"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
             />
 
-            <path d="M273 173H313" stroke="#C7D2FE" strokeWidth="2" />
+            <path
+              d="M273 173H313"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+              strokeWidth="2"
+            />
 
             <rect x="289" y="170" width="8" height="7" rx="2" fill="white" />
 
@@ -354,28 +371,51 @@ export default function AllCareerRoutes() {
 
             <path
               d="M148 49V18"
-              stroke="#4338CA"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
               strokeWidth="3"
               strokeLinecap="round"
             />
 
-            <path d="M148 19H176L168 28L176 37H148V19Z" fill="#818CF8" />
+            <path
+              d="M148 19H176L168 28L176 37H148V19Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+            />
 
             {/* Decorative Sparkles */}
             <path
               d="M310 20V36M302 28H318
            M12 111V125M5 118H19
            M320 98V112M313 105H327"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             {/* Decorative Dots */}
-            <circle cx="102" cy="13" r="4" fill="#A5B4FC" />
-            <circle cx="218" cy="19" r="3" fill="#C7D2FE" />
-            <circle cx="14" cy="171" r="3" fill="#A5B4FC" />
-            <circle cx="307" cy="66" r="4" fill="#C7D2FE" />
+            <circle
+              cx="102"
+              cy="13"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="218"
+              cy="19"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="14"
+              cy="171"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="307"
+              cy="66"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
           </svg>
         }
       />

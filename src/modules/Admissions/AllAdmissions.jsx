@@ -151,6 +151,7 @@ export default function AllAdmissions() {
   return (
     <div className="space-y-6">
       <SectionHero
+        section="admissions"
         title={tab === "categories" ? "Admission Categories" : title}
         description={
           tab === "categories"
@@ -193,7 +194,7 @@ export default function AllAdmissions() {
                 {/* Rear Folder */}
                 <path
                   d="M72 45H145L165 65H282Q294 65 294 77V173Q294 185 282 185H72Q60 185 60 173V57Q60 45 72 45Z"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* Documents Inside Folder */}
@@ -204,19 +205,19 @@ export default function AllAdmissions() {
                     width="100"
                     height="135"
                     rx="9"
-                    fill="#EEF2FF"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   />
 
                   <path
                     d="M101 43H168"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
 
                   <path
                     d="M101 60H168M101 74H158M101 88H168"
-                    stroke="#A5B4FC"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -235,14 +236,14 @@ export default function AllAdmissions() {
 
                   <path
                     d="M195 46H263"
-                    stroke="#6366F1"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                     strokeWidth="6"
                     strokeLinecap="round"
                   />
 
                   <path
                     d="M195 63H263M195 77H251M195 91H263"
-                    stroke="#C7D2FE"
+                    stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     strokeWidth="4"
                     strokeLinecap="round"
                   />
@@ -251,13 +252,13 @@ export default function AllAdmissions() {
                 {/* Front Folder */}
                 <path
                   d="M49 100Q50 89 63 89H291Q305 89 303 103L287 190Q285 201 272 201H70Q57 201 55 188L39 108Q38 100 49 100Z"
-                  fill="#C7D2FE"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 />
 
                 {/* Folder Highlight */}
                 <path
                   d="M53 106H289"
-                  stroke="#EEF2FF"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                 />
@@ -269,7 +270,7 @@ export default function AllAdmissions() {
                   width="112"
                   height="63"
                   rx="12"
-                  fill="#EEF2FF"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                 />
 
                 {[
@@ -285,7 +286,7 @@ export default function AllAdmissions() {
                       width="40"
                       height="18"
                       rx="5"
-                      fill="#818CF8"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
                     />
 
                     <path
@@ -320,7 +321,7 @@ export default function AllAdmissions() {
                     width="19"
                     height="19"
                     rx="5"
-                    fill="#6366F1"
+                    fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   />
                 ))}
 
@@ -334,11 +335,16 @@ export default function AllAdmissions() {
                   fill="white"
                 />
 
-                <circle cx="296.5" cy="174.5" r="22" fill="#E0E7FF" />
+                <circle
+                  cx="296.5"
+                  cy="174.5"
+                  r="22"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
+                />
 
                 <path
                   d="M296.5 162V187M284 174.5H309"
-                  stroke="#6366F1"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   strokeWidth="4"
                   strokeLinecap="round"
                 />
@@ -356,7 +362,7 @@ export default function AllAdmissions() {
                   width="170"
                   height="184"
                   rx="15"
-                  fill="#312E81"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #312E81), white 5%)"
                   fillOpacity="0.2"
                   transform="rotate(8 176 114)"
                 />
@@ -368,7 +374,7 @@ export default function AllAdmissions() {
                   width="175"
                   height="184"
                   rx="15"
-                  fill="#A5B4FC"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 />
 
                 {/* Application Paper */}
@@ -388,29 +394,47 @@ export default function AllAdmissions() {
                   width="73"
                   height="26"
                   rx="8"
-                  fill="#6366F1"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                 />
 
-                <circle cx="164.5" cy="24" r="4" fill="#C7D2FE" />
+                <circle
+                  cx="164.5"
+                  cy="24"
+                  r="4"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                />
 
                 {/* Student Profile */}
-                <circle cx="117" cy="66" r="17" fill="#E0E7FF" />
+                <circle
+                  cx="117"
+                  cy="66"
+                  r="17"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
+                />
 
-                <circle cx="117" cy="61" r="6" fill="#818CF8" />
+                <circle
+                  cx="117"
+                  cy="61"
+                  r="6"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+                />
 
-                <path d="M105 77C105 63 129 63 129 77" fill="#818CF8" />
+                <path
+                  d="M105 77C105 63 129 63 129 77"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+                />
 
                 {/* Student Information */}
                 <path
                   d="M145 61H220"
-                  stroke="#6366F1"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   strokeWidth="6"
                   strokeLinecap="round"
                 />
 
                 <path
                   d="M145 73H204"
-                  stroke="#A5B4FC"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                   strokeWidth="4"
                   strokeLinecap="round"
                 />
@@ -424,7 +448,7 @@ export default function AllAdmissions() {
                       width="128"
                       height="21"
                       rx="5"
-                      fill="#EEF2FF"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
                     />
 
                     <rect
@@ -433,12 +457,12 @@ export default function AllAdmissions() {
                       width="13"
                       height="13"
                       rx="3"
-                      fill="#C7D2FE"
+                      fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                     />
 
                     <path
                       d={`M111 ${y + 10}L114 ${y + 13}L119 ${y + 7}`}
-                      stroke="#4338CA"
+                      stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                       strokeWidth="2"
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -446,7 +470,7 @@ export default function AllAdmissions() {
 
                     <path
                       d={`M131 ${y + 10}H216`}
-                      stroke="#A5B4FC"
+                      stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                       strokeWidth="4"
                       strokeLinecap="round"
                     />
@@ -456,14 +480,14 @@ export default function AllAdmissions() {
                 {/* Signature Line */}
                 <path
                   d="M103 183H155"
-                  stroke="#C7D2FE"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                   strokeWidth="3"
                   strokeLinecap="round"
                 />
 
                 <path
                   d="M165 184C174 166 182 192 191 177C199 168 208 185 222 174"
-                  stroke="#6366F1"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   strokeWidth="2"
                   strokeLinecap="round"
                 />
@@ -478,11 +502,14 @@ export default function AllAdmissions() {
                   fill="white"
                 />
 
-                <path d="M21 42L51 27L81 42L51 57Z" fill="#6366F1" />
+                <path
+                  d="M21 42L51 27L81 42L51 57Z"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+                />
 
                 <path
                   d="M32 48V61C42 71 60 71 70 61V48L51 57Z"
-                  fill="#4338CA"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
                 />
 
                 <path
@@ -526,13 +553,19 @@ export default function AllAdmissions() {
                   fill="white"
                 />
 
-                <path d="M273 27H293L309 43V75H273Z" fill="#C7D2FE" />
+                <path
+                  d="M273 27H293L309 43V75H273Z"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+                />
 
-                <path d="M293 27V43H309" fill="#818CF8" />
+                <path
+                  d="M293 27V43H309"
+                  fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+                />
 
                 <path
                   d="M281 53H301M281 61H301M281 69H295"
-                  stroke="#6366F1"
+                  stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                   strokeWidth="2.5"
                   strokeLinecap="round"
                 />
@@ -544,15 +577,30 @@ export default function AllAdmissions() {
               d="M110 10V24M103 17H117
            M15 113V127M8 120H22
            M320 99V113M313 106H327"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             {/* Decorative Dots */}
-            <circle cx="216" cy="10" r="4" fill="#A5B4FC" />
-            <circle cx="25" cy="180" r="4" fill="#C7D2FE" />
-            <circle cx="317" cy="8" r="3" fill="#A5B4FC" />
+            <circle
+              cx="216"
+              cy="10"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="25"
+              cy="180"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="317"
+              cy="8"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
           </svg>
         }
       />

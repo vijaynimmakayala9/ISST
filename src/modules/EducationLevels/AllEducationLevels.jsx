@@ -123,6 +123,7 @@ export default function AllEducationLevels() {
   return (
     <>
       <SectionHero
+        section="education-levels"
         title="Education Levels"
         description="Manage and organize education levels"
         label="ISST · Education Management"
@@ -158,7 +159,7 @@ export default function AllEducationLevels() {
                 width="102"
                 height="140"
                 rx="10"
-                fill="#EEF2FF"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
               />
 
               <rect
@@ -167,14 +168,14 @@ export default function AllEducationLevels() {
                 width="84"
                 height="122"
                 rx="6"
-                stroke="#A5B4FC"
+                stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 strokeWidth="2"
               />
 
               {/* Certificate Heading */}
               <path
                 d="M246 65H291"
-                stroke="#6366F1"
+                stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
                 strokeWidth="5"
                 strokeLinecap="round"
               />
@@ -182,7 +183,7 @@ export default function AllEducationLevels() {
               {/* Certificate Lines */}
               <path
                 d="M239 81H299M239 93H299M239 105H285"
-                stroke="#A5B4FC"
+                stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
                 strokeWidth="4"
                 strokeLinecap="round"
               />
@@ -190,16 +191,21 @@ export default function AllEducationLevels() {
               {/* Certificate Ribbon */}
               <path
                 d="M255 140L249 162L264 155L278 163L274 140Z"
-                fill="#818CF8"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
               />
 
-              <circle cx="265" cy="133" r="17" fill="#6366F1" />
+              <circle
+                cx="265"
+                cy="133"
+                r="17"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+              />
 
               <circle
                 cx="265"
                 cy="133"
                 r="11"
-                stroke="#C7D2FE"
+                stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
                 strokeWidth="2"
               />
 
@@ -219,7 +225,7 @@ export default function AllEducationLevels() {
               width="210"
               height="32"
               rx="6"
-              fill="#A5B4FC"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
             />
 
             <rect
@@ -228,12 +234,12 @@ export default function AllEducationLevels() {
               width="197"
               height="20"
               rx="3"
-              fill="#EEF2FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
             />
 
             <path
               d="M64 182H239M64 190H239"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="1.5"
             />
 
@@ -244,7 +250,7 @@ export default function AllEducationLevels() {
               width="195"
               height="32"
               rx="6"
-              fill="#4338CA"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
             />
 
             <rect
@@ -258,12 +264,15 @@ export default function AllEducationLevels() {
 
             <path
               d="M86 150H247M86 158H247"
-              stroke="#E0E7FF"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
               strokeWidth="1.5"
             />
 
             {/* Book Bookmark */}
-            <path d="M221 144H234V171L227.5 165L221 171Z" fill="#818CF8" />
+            <path
+              d="M221 144H234V171L227.5 165L221 171Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
+            />
 
             {/* Top Book */}
             <rect
@@ -272,7 +281,7 @@ export default function AllEducationLevels() {
               width="200"
               height="30"
               rx="6"
-              fill="#818CF8"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
             />
 
             <rect
@@ -281,29 +290,41 @@ export default function AllEducationLevels() {
               width="187"
               height="18"
               rx="3"
-              fill="#EEF2FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
             />
 
             <path
               d="M58 120H225M58 126H225"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="1.5"
             />
 
             {/* Graduation Cap Base */}
             <path
               d="M84 62V91C111 112 159 112 186 91V62L135 82Z"
-              fill="#A5B4FC"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
             />
 
             {/* Graduation Cap Top */}
-            <path d="M40 53L135 14L230 53L135 92L40 53Z" fill="#EEF2FF" />
+            <path
+              d="M40 53L135 14L230 53L135 92L40 53Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
+            />
 
             {/* Graduation Cap Highlight */}
-            <path d="M40 53L135 14L230 53L135 67L40 53Z" fill="#C7D2FE" />
+            <path
+              d="M40 53L135 14L230 53L135 67L40 53Z"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
 
             {/* Cap Button */}
-            <ellipse cx="135" cy="53" rx="7" ry="4" fill="#6366F1" />
+            <ellipse
+              cx="135"
+              cy="53"
+              rx="7"
+              ry="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+            />
 
             {/* Graduation Tassel */}
             <path
@@ -319,30 +340,50 @@ export default function AllEducationLevels() {
             {/* Decorative Stars */}
             <path
               d="M25 24V40M17 32H33"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             <path
               d="M306 12V28M298 20H314"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             <path
               d="M304 189V203M297 196H311"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             {/* Decorative Dots */}
-            <circle cx="19" cy="94" r="4" fill="#A5B4FC" />
-            <circle cx="197" cy="17" r="3" fill="#C7D2FE" />
-            <circle cx="325" cy="103" r="4" fill="#A5B4FC" />
-            <circle cx="18" cy="183" r="3" fill="#C7D2FE" />
+            <circle
+              cx="19"
+              cy="94"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="197"
+              cy="17"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="325"
+              cy="103"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="18"
+              cy="183"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
           </svg>
         }
       />

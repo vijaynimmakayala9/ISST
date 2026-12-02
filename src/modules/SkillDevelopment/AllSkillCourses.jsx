@@ -126,6 +126,7 @@ export default function AllSkillCourses() {
   return (
     <>
       <SectionHero
+        section="skill-development"
         title="Skill Development"
         description="Manage and organize skill development"
         label="ISST · Skill Management"
@@ -160,23 +161,44 @@ export default function AllSkillCourses() {
               width="240"
               height="137"
               rx="14"
-              fill="#EEF2FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
             />
 
             {/* Card Header */}
-            <rect x="58" y="78" width="85" height="7" rx="3.5" fill="#6366F1" />
+            <rect
+              x="58"
+              y="78"
+              width="85"
+              height="7"
+              rx="3.5"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+            />
 
-            <rect x="58" y="90" width="55" height="4" rx="2" fill="#A5B4FC" />
+            <rect
+              x="58"
+              y="90"
+              width="55"
+              height="4"
+              rx="2"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
 
             {/* Chart Grid */}
             <path
               d="M60 110H270M60 130H270M60 150H270M60 170H270M60 190H270"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="1.5"
             />
 
             {/* Skill Progress Bars */}
-            <rect x="70" y="158" width="27" height="32" rx="5" fill="#A5B4FC" />
+            <rect
+              x="70"
+              y="158"
+              width="27"
+              height="32"
+              rx="5"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
 
             <rect
               x="110"
@@ -184,7 +206,7 @@ export default function AllSkillCourses() {
               width="27"
               height="48"
               rx="5"
-              fill="#818CF8"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
             />
 
             <rect
@@ -193,7 +215,7 @@ export default function AllSkillCourses() {
               width="27"
               height="65"
               rx="5"
-              fill="#6366F1"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
             />
 
             <rect
@@ -202,7 +224,7 @@ export default function AllSkillCourses() {
               width="27"
               height="78"
               rx="5"
-              fill="#4338CA"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
             />
 
             <rect
@@ -211,13 +233,13 @@ export default function AllSkillCourses() {
               width="27"
               height="90"
               rx="5"
-              fill="#6366F1"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
             />
 
             {/* Growth Arrow */}
             <path
               d="M70 143L110 121L150 131L190 99L240 83"
-              stroke="#4338CA"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
               strokeWidth="4"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -225,7 +247,7 @@ export default function AllSkillCourses() {
 
             <path
               d="M222 83H240V101"
-              stroke="#4338CA"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
               strokeWidth="4"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -252,11 +274,18 @@ export default function AllSkillCourses() {
             />
 
             {/* Bulb Base */}
-            <rect x="45" y="76" width="18" height="8" rx="2" fill="#6366F1" />
+            <rect
+              x="45"
+              y="76"
+              width="18"
+              height="8"
+              rx="2"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+            />
 
             <path
               d="M48 89H60"
-              stroke="#4338CA"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #4338CA), white 12%)"
               strokeWidth="4"
               strokeLinecap="round"
             />
@@ -273,12 +302,22 @@ export default function AllSkillCourses() {
             <g transform="translate(275 43)">
               <path
                 d="M-7-29H7L10-21L18-18L26-20L33-8L27 0L28 8L33 14L26 26L17 23L9 27L7 34H-7L-10 26L-18 23L-26 26L-33 14L-27 6L-28-2L-33-8L-26-20L-17-18L-9-22Z"
-                fill="#C7D2FE"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               />
 
-              <circle cx="0" cy="2" r="19" fill="#EEF2FF" />
+              <circle
+                cx="0"
+                cy="2"
+                r="19"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #EEF2FF), white 91%)"
+              />
 
-              <circle cx="0" cy="2" r="12" fill="#6366F1" />
+              <circle
+                cx="0"
+                cy="2"
+                r="12"
+                fill="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
+              />
             </g>
 
             {/* Floating Completed Skills Checklist */}
@@ -291,7 +330,7 @@ export default function AllSkillCourses() {
               width="55"
               height="5"
               rx="2.5"
-              fill="#818CF8"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #818CF8), white 45%)"
             />
 
             {/* Checklist Item 1 */}
@@ -301,12 +340,12 @@ export default function AllSkillCourses() {
               width="16"
               height="16"
               rx="4"
-              fill="#E0E7FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
             />
 
             <path
               d="M262 145L265 148L271 141"
-              stroke="#6366F1"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -314,7 +353,7 @@ export default function AllSkillCourses() {
 
             <path
               d="M282 145H315"
-              stroke="#A5B4FC"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
               strokeWidth="4"
               strokeLinecap="round"
             />
@@ -326,12 +365,12 @@ export default function AllSkillCourses() {
               width="16"
               height="16"
               rx="4"
-              fill="#E0E7FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
             />
 
             <path
               d="M262 166L265 169L271 162"
-              stroke="#6366F1"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -339,7 +378,7 @@ export default function AllSkillCourses() {
 
             <path
               d="M282 166H315"
-              stroke="#A5B4FC"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
               strokeWidth="4"
               strokeLinecap="round"
             />
@@ -351,12 +390,12 @@ export default function AllSkillCourses() {
               width="16"
               height="16"
               rx="4"
-              fill="#E0E7FF"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #E0E7FF), white 82%)"
             />
 
             <path
               d="M262 187L265 190L271 183"
-              stroke="#6366F1"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #6366F1), white 30%)"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -364,7 +403,7 @@ export default function AllSkillCourses() {
 
             <path
               d="M282 187H308"
-              stroke="#A5B4FC"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
               strokeWidth="4"
               strokeLinecap="round"
             />
@@ -372,15 +411,30 @@ export default function AllSkillCourses() {
             {/* Decorative Sparkles */}
             <path
               d="M125 18V34M117 26H133M18 139V155M10 147H26M320 78V94M312 86H328"
-              stroke="#C7D2FE"
+              stroke="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
               strokeWidth="2.5"
               strokeLinecap="round"
             />
 
             {/* Decorative Dots */}
-            <circle cx="177" cy="22" r="4" fill="#A5B4FC" />
-            <circle cx="24" cy="190" r="4" fill="#C7D2FE" />
-            <circle cx="223" cy="39" r="3" fill="#A5B4FC" />
+            <circle
+              cx="177"
+              cy="22"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
+            <circle
+              cx="24"
+              cy="190"
+              r="4"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #C7D2FE), white 71%)"
+            />
+            <circle
+              cx="223"
+              cy="39"
+              r="3"
+              fill="color-mix(in srgb, var(--hero-illustration-color, #A5B4FC), white 58%)"
+            />
           </svg>
         }
       />

@@ -1,30 +1,43 @@
+import { sectionThemes } from "../../sectionThemes";
 import React, { useEffect, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
-import {
-  LayoutDashboard,
-  GraduationCap,
-  BookOpen,
-  Map,
-  School,
-  Image,
-  LogOut,
-  X,
-  Layers3,
-  ChevronDown,
-  ChevronRight,
-  Award,
-  ClipboardList,
-  Landmark,
-  FileCheck2,
-  BriefcaseBusiness,
-  Tags,
-} from "lucide-react";
+import { ChevronDown, ChevronRight, X } from "lucide-react";
+import SvgPaths from "../common/SvgPaths";
+
+const iconPaths = {
+  dashboard:
+    "M3.5 12.5h7v8h-7zM13.5 3.5h7v8h-7zM3.5 3.5h7v6h-7zM13.5 14.5h7v6h-7z",
+  education: "m2.5 9 9.5-5 9.5 5-9.5 5-9.5-5Zm4 2v5c3 3 8 3 11 0v-5m4-2v6",
+  guidance:
+    "M12 3.5a8.5 8.5 0 1 1 0 17 8.5 8.5 0 0 1 0-17Zm3.5 5-2 5-5 2 2-5 5-2Z",
+  skills: "m13 2.5-9 11h7l-1 8 10-12h-7l1-7ZM5 5v3M3.5 6.5h3",
+  courses:
+    "M4 5.5h5.5A2.5 2.5 0 0 1 12 8v11a4 4 0 0 0-3-1.5H4zM20 5.5h-5.5A2.5 2.5 0 0 0 12 8m8-2.5v12h-5a4 4 0 0 0-3 1.5M7 9h2m-2 4h2m6-4h2m-2 4h2",
+  roadmap:
+    "M4 20h4c2 0 3-1 3-3v-2c0-2 1-3 3-3h3c2 0 3-1 3-3V7m-3 3 3-3 3 3M4 20a2 2 0 1 1 0-4 2 2 0 0 1 0 4ZM13 4h4l-1 1.5L17 7h-4v2",
+  colleges: "m3 9 9-5 9 5H3Zm2 11v-8m5 8v-8m4 8v-8m5 8v-8M3 20h18",
+  banners: "M3 5h18v14H3zM3 15l4-4 4 4 4-3 6 5m-4-8h.1",
+  scholarships:
+    "M12 3 14.6 8.3 20.5 9.2 16.2 13.4 17.2 19.3 12 16.5 6.8 19.3 7.8 13.4 3.5 9.2 9.4 8.3 12 3Z",
+  exams: "M8 5H5v16h14V5h-3m-8 0V3h8v4H8zm0 7 1 1 2-2m2 1h3m-8 5h8",
+  loans: "M4 6h16v12H4zM4 9h16m-9 3h3l-3 4m0-3h3",
+  admissions: "M5 3h10l4 4v14H5zm10 0v5h4M8 14l2 2 5-5",
+  training: "M3 4h18v12H3zM8 20l4-4 4 4m-8-9 3 2 5-5",
+  jobs: "M3 8h18v12H3zm5 0V4h8v4M3 13l9 2 9-2m-9 1v3",
+  categories: "M4 4h8l8 8-8 8-8-8zm4 4h.1",
+  logout: "M10 4H4v16h6m3-12 4 4-4 4m-4-4h12",
+};
+
+const sharedIconColors = {
+  dashboard: "bg-violet-100 text-violet-700",
+  guidance: "bg-purple-100 text-purple-700",
+};
 
 const guidance = [
-  { path: "skill-development", label: "Skill Development", Icon: BookOpen },
-  { path: "course-selection", label: "Course Selection", Icon: Layers3 },
-  { path: "career-route-map", label: "Career Route Map", Icon: Map },
-  { path: "college-selection", label: "College Selection", Icon: School },
+  { path: "skill-development", label: "Skill Development", icon: "skills" },
+  { path: "course-selection", label: "Course Selection", icon: "courses" },
+  { path: "career-route-map", label: "Career Route Map", icon: "roadmap" },
+  { path: "college-selection", label: "College Selection", icon: "colleges" },
 ];
 
 const resources = [
@@ -32,31 +45,31 @@ const resources = [
     path: "entrance-exams",
     label: "Entrance Exams",
     category: "Exam Categories",
-    Icon: ClipboardList,
+    icon: "exams",
   },
   {
     path: "education-loans",
     label: "Education Loans",
     category: "Loan Categories",
-    Icon: Landmark,
+    icon: "loans",
   },
   {
     path: "admissions",
     label: "Admissions",
     category: "Admission Categories",
-    Icon: FileCheck2,
+    icon: "admissions",
   },
   {
     path: "placement-trainings",
     label: "Placement Trainings",
     category: "Placement Categories",
-    Icon: BriefcaseBusiness,
+    icon: "training",
   },
   {
     path: "jobs",
     label: "Jobs",
     category: "Job Categories",
-    Icon: BriefcaseBusiness,
+    icon: "jobs",
   },
 ];
 
@@ -105,14 +118,22 @@ export default function Sidebar({
         : "border-transparent font-medium text-slate-800 hover:border-white/80 hover:bg-white/60 hover:text-[#4338CA]"
     } ${collapsed ? "lg:justify-center lg:px-1 lg:gap-0" : ""}`;
 
-  const menuIcon = (Icon, active, nested = false) => (
+  const menuIcon = (icon, active, nested = false, path) => (
     <span
-      className={`flex shrink-0 items-center justify-center rounded-xl transition-colors ${nested ? "h-7 w-7" : "h-9 w-9"} ${active ? "bg-[#E0E7FF] text-[#4338CA]" : "text-slate-700 group-hover:bg-indigo-100/70 group-hover:text-[#4338CA]"}`}
+      className={`flex shrink-0 items-center justify-center rounded-xl transition-shadow group-hover:shadow-sm ${nested ? "h-7 w-7" : "h-9 w-9"} ${sectionThemes[path?.split("/")[0]]?.badge ?? sharedIconColors[icon]} ${active ? "ring-1 ring-current/20" : ""}`}
     >
-      <Icon
-        size={nested ? 15 : 20}
-        strokeWidth={active ? 2.3 : 1.85}
-        aria-hidden="true"
+      <SvgPaths
+        viewBox="0 0 24 24"
+        className={nested ? "h-4 w-4" : "h-5 w-5"}
+        paths={[
+          {
+            d: iconPaths[icon],
+            stroke: "currentColor",
+            strokeWidth: active ? 2.2 : 1.75,
+            strokeLinecap: "round",
+            strokeLinejoin: "round",
+          },
+        ]}
       />
     </span>
   );
@@ -128,7 +149,7 @@ export default function Sidebar({
     </div>
   );
 
-  const item = ({ path, label, Icon }, nested = false) => (
+  const item = ({ path, label, icon }, nested = false) => (
     <NavLink
       key={path}
       to={`/admin/${path}`}
@@ -139,7 +160,7 @@ export default function Sidebar({
     >
       {({ isActive }) => (
         <>
-          {menuIcon(Icon, isActive, nested)}
+          {menuIcon(icon, isActive, nested, path)}
           <span className={`min-w-0 flex-1 leading-snug ${hideCollapsed}`}>
             {label}
           </span>
@@ -155,7 +176,7 @@ export default function Sidebar({
     </NavLink>
   );
 
-  const dropdown = ({ label, Icon, active, expanded, id, onClick }) => (
+  const dropdown = ({ label, icon, active, expanded, id, onClick, path }) => (
     <button
       type="button"
       title={label}
@@ -164,7 +185,7 @@ export default function Sidebar({
       onClick={onClick}
       className={menuClass(active)}
     >
-      {menuIcon(Icon, active)}
+      {menuIcon(icon, active, false, path)}
       <span className={`min-w-0 flex-1 leading-snug ${hideCollapsed}`}>
         {label}
       </span>
@@ -243,19 +264,19 @@ export default function Sidebar({
           {item({
             path: "dashboard",
             label: "Dashboard",
-            Icon: LayoutDashboard,
+            icon: "dashboard",
           })}
 
           {section("Management")}
-          {item({ path: "banners", label: "Banners", Icon: Image })}
+          {item({ path: "banners", label: "Banners", icon: "banners" })}
           {item({
             path: "education-levels",
             label: "Education Levels",
-            Icon: GraduationCap,
+            icon: "education",
           })}
           {dropdown({
             label: "Guidance",
-            Icon: BookOpen,
+            icon: "guidance",
             active: guidanceActive,
             expanded: guidanceOpen,
             id: "guidance-menu",
@@ -273,14 +294,19 @@ export default function Sidebar({
           </div>
 
           {section("Resources")}
-          {item({ path: "scholarships", label: "Scholarships", Icon: Award })}
-          {resources.map(({ path, label, category, Icon }) => {
+          {item({
+            path: "scholarships",
+            label: "Scholarships",
+            icon: "scholarships",
+          })}
+          {resources.map(({ path, label, category, icon }) => {
             const expanded = openResource === path;
             return (
               <div key={path}>
                 {dropdown({
                   label,
-                  Icon,
+                  icon,
+                  path,
                   active: activeResource === path,
                   expanded,
                   id: `${path}-menu`,
@@ -295,10 +321,14 @@ export default function Sidebar({
                   className={submenuClass}
                 >
                   {item(
-                    { path: `${path}/categories`, label: category, Icon: Tags },
+                    {
+                      path: `${path}/categories`,
+                      label: category,
+                      icon: "categories",
+                    },
                     true,
                   )}
-                  {item({ path, label: `All ${label}`, Icon }, true)}
+                  {item({ path, label: `All ${label}`, icon }, true)}
                 </div>
               </div>
             );
@@ -331,7 +361,19 @@ export default function Sidebar({
             title="Sign out"
             className={`group flex min-h-[48px] w-full items-center gap-2.5 rounded-2xl border border-rose-200 bg-white/85 px-3 text-sm font-semibold text-rose-600 shadow-[0_4px_14px_rgba(225,29,72,0.08)] transition-colors hover:border-rose-300 hover:bg-rose-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-300 ${collapsed ? "lg:justify-center lg:px-1" : ""}`}
           >
-            <LogOut size={20} className="shrink-0" />
+            <SvgPaths
+              viewBox="0 0 24 24"
+              className="h-5 w-5 shrink-0"
+              paths={[
+                {
+                  d: iconPaths.logout,
+                  stroke: "currentColor",
+                  strokeWidth: 1.75,
+                  strokeLinecap: "round",
+                  strokeLinejoin: "round",
+                },
+              ]}
+            />
             <span className={`flex-1 text-left ${hideCollapsed}`}>Logout</span>
             <ChevronRight
               size={16}
