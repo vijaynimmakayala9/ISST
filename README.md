@@ -218,3 +218,22 @@ ISST_Admin_Panel_Redesigned/
 #   I S S T 
  
  
+
+## Jobs and Admin Profile
+
+- **Jobs** follows **Placement Trainings** in the sidebar. Use `/admin/jobs` for job listings and `/admin/jobs/categories` for job categories.
+- Job forms support education targets, responsibilities, skills, application URLs, and active/inactive status.
+- Open the account link in the header or sidebar to view the read-only **Admin Profile** at `/admin/profile`. The profile request uses the current session token.
+
+### Shared SVG hero
+
+Admin pages use `src/components/common/SectionHero.jsx`. Pass the title and description as props. An optional label, action, and illustration let each page supply its own content.
+
+```jsx
+<SectionHero
+  title="Jobs"
+  description="Manage job listings and education targets."
+  actionLabel="Add job"
+  onAction={openJobEditor}
+/>
+```

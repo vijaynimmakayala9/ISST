@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React, { useEffect, useState } from "react";
 import {
   GraduationCap,
@@ -87,10 +88,16 @@ export default function Header({
           >
             {fullscreen ? <Minimize size={19} /> : <Maximize size={19} />}
           </button>
-          <ShieldCheck size={18} className="text-[#6366F1]" />
-          <span className="max-w-[170px] truncate text-sm font-semibold text-[#312E81]">
-            {adminName}
-          </span>
+          <Link
+            to="/admin/profile"
+            aria-label="Admin profile"
+            className="flex items-center gap-2 rounded-xl p-2 hover:bg-indigo-50 focus-visible:ring-2 focus-visible:ring-indigo-400"
+          >
+            <ShieldCheck size={18} className="text-[#6366F1]" />
+            <span className="max-w-[170px] truncate text-sm font-semibold text-[#312E81]">
+              {adminName}
+            </span>
+          </Link>
         </div>
       </header>
     </>

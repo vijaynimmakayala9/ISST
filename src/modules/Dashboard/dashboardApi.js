@@ -1,3 +1,4 @@
+import { jobApi } from "../Jobs/jobApi";
 import { list as levels } from "../EducationLevels/educationLevelsApi";
 import { list as skills } from "../SkillDevelopment/skillDevelopmentApi";
 import { list as courses } from "../CourseSelection/courseSelectionApi";
@@ -23,6 +24,7 @@ export const countRequests = {
   "education-loans": async () =>
     (await educationLoanApi.list({ limit: 1 })).total,
   admissions: async () => (await admissionApi.list({ limit: 1 })).total,
+  jobs: async () => (await jobApi.list({ limit: 1 })).total,
   "placement-trainings": async () =>
     (await placementTrainingApi.list({ limit: 1 })).total,
 };

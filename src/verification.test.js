@@ -217,7 +217,7 @@ test("protected login, dashboard count, session storage and logout", async () =>
   ).toBe(true);
   expect(sessionStorage.getItem("isst_admin_session")).toBeTruthy();
   expect(localStorage.getItem("isst_admin_session")).toBeNull();
-  await click("Sign out");
+  await click("Logout");
   expect(location.pathname).toBe("/admin/login");
   expect(sessionStorage.getItem("isst_admin_session")).toBeNull();
 });
@@ -238,10 +238,16 @@ test.each([
   ["education-loans/categories", "Loan Categories"],
   ["admissions/categories", "Admission Categories"],
   ["placement-trainings/categories", "Placement Categories"],
+  ["jobs", "Jobs"],
+  ["jobs/categories", "Job Categories"],
 ])("renders route /admin/%s with its own hero", async (path, heading) => {
   await mount(path);
   expect(container.querySelector("h1").textContent).toBe(heading);
-  expect(container.querySelector(".section-hero")).toBeTruthy();
+  expect(
+    container
+      .querySelector("h1")
+      .closest("[data-section-hero]"),
+  ).toBeTruthy();
 });
 
 test("Placement details, editing, video removal, pagination and delete confirmation", async () => {
@@ -387,5 +393,56 @@ test("Loan form accepts a zero rate and sends a null URL for in-app applications
       applyUrl: null,
       targets: [{ level: "Degree" }],
     }),
+  );
+});
+
+test("Jobs route displays records and sends the inactive filter", async () => {
+  const fallback = client.get.getMockImplementation();
+  client.get.mockImplementation((path, options) => {
+    if (path === "/api/admin/jobs/all")
+      return Promise.resolve({
+        data: {
+          jobs: [
+            {
+              _id: id,
+              role: "Software intern",
+              company: "Example",
+              isActive: false,
+            },
+          ],
+          total: 1,
+        },
+      });
+    return fallback(path, options);
+  });
+  await mount("jobs");
+  expect(container.querySelector("h1").textContent).toBe("Jobs");
+  expect(container.querySelector("tbody").textContent).toContain(
+    "Software intern",
+  );
+  await fill(field("Status"), "false");
+  expect(client.get).toHaveBeenLastCalledWith("/api/admin/jobs/all", {
+    params: { page: 1, limit: 20, isActive: "false" },
+  });
+});
+
+test("Admin Profile loads authenticated account details", async () => {
+  client.get.mockResolvedValue({
+    data: {
+      success: true,
+      admin: {
+        name: "Demo Admin",
+        email: "admin@example.com",
+        mobile: "12345",
+      },
+    },
+  });
+  await mount("profile");
+  expect(client.get).toHaveBeenCalledWith("/api/admin/profile", {
+    signal: expect.anything(),
+  });
+  expect(container.querySelector("h1").textContent).toBe("Admin Profile");
+  expect(container.querySelector("main").textContent).toContain(
+    "admin@example.com",
   );
 });

@@ -17,6 +17,9 @@ import AllEntranceExams from "./modules/EntranceExam/AllEntranceExams";
 import AllEducationLoans from "./modules/EducationLoans/AllEducationLoans";
 import AllAdmissions from "./modules/Admissions/AllAdmissions";
 import AllPlacementTrainings from "./modules/PlacementTrainings/AllPlacementTrainings";
+import AllJobs from "./modules/Jobs/AllJobs";
+import AdminProfilePage from "./modules/AdminProfile/AdminProfilePage";
+
 export default function App() {
   return (
     <AuthProvider>
@@ -63,6 +66,9 @@ export default function App() {
                 path="placement-trainings/categories"
                 element={<AllPlacementTrainings />}
               />
+              <Route path="jobs" element={<AllJobs />} />
+              <Route path="jobs/categories" element={<AllJobs />} />
+              <Route path="profile" element={<AdminProfilePage />} />
             </Route>
           </Route>
           <Route

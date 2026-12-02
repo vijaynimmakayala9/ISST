@@ -1,3 +1,4 @@
+import SectionHero from "../../components/common/SectionHero";
 import React, { useCallback, useEffect, useState } from "react";
 import {
   Plus,
@@ -124,66 +125,17 @@ export default function AllCareerRoutes() {
   }
   return (
     <>
-      <div className="relative isolate mb-7 flex min-h-[200px] w-full items-center overflow-hidden rounded-2xl bg-gradient-to-r from-[#312E81] via-[#4338CA] to-[#6366F1] px-5 py-6 text-white shadow-lg shadow-indigo-200 sm:px-8">
-        {/* Full Width SVG Background */}
-        <svg
-          className="pointer-events-none absolute inset-0 -z-10 h-full w-full"
-          viewBox="0 0 1440 240"
-          preserveAspectRatio="none"
-          fill="none"
-          aria-hidden="true"
-        >
-          {/* Top Wave */}
-          <path
-            d="M700 0C880 170 1080 -30 1440 70V0H700Z"
-            fill="#A5B4FC"
-            fillOpacity="0.15"
-          />
-
-          {/* Bottom Waves */}
-          <path
-            d="M450 240C700 60 950 280 1180 130C1300 55 1380 100 1440 80V240H450Z"
-            fill="#A5B4FC"
-            fillOpacity="0.16"
-          />
-
-          <path
-            d="M650 240C850 120 1050 260 1220 160C1330 100 1390 145 1440 125V240H650Z"
-            fill="#C7D2FE"
-            fillOpacity="0.15"
-          />
-
-          {/* Decorative Lines */}
-          <path
-            d="M750 0C850 180 1150 20 1440 110"
-            stroke="white"
-            strokeOpacity="0.12"
-            strokeWidth="1.5"
-          />
-
-          <path
-            d="M650 240C850 80 1100 270 1440 120"
-            stroke="white"
-            strokeOpacity="0.12"
-            strokeWidth="1.5"
-          />
-
-          {/* Decorative Circles */}
-          <circle
-            cx="1280"
-            cy="120"
-            r="110"
-            stroke="white"
-            strokeOpacity="0.1"
-          />
-
-          <circle cx="1280" cy="120" r="90" fill="white" fillOpacity="0.05" />
-
-          <circle cx="80" cy="20" r="130" fill="white" fillOpacity="0.025" />
-        </svg>
-
-        {/* Career Route Map SVG Illustration */}
-        <div className="pointer-events-none absolute inset-y-0 right-6 hidden w-[32%] max-w-[340px] items-center justify-center md:flex lg:right-12">
+      <SectionHero
+        title="Career Route Map"
+        description="Manage and organize career route map"
+        label="ISST · Career Management"
+        actionLabel="Add new"
+        onAction={() => {
+          setEdit(null);
+          setShow(true);
+        }}
+        actionIcon={<Plus size={18} />}
+        illustration={
           <svg
             viewBox="0 0 340 220"
             className="h-auto max-h-[190px] w-full"
@@ -425,43 +377,8 @@ export default function AllCareerRoutes() {
             <circle cx="14" cy="171" r="3" fill="#A5B4FC" />
             <circle cx="307" cy="66" r="4" fill="#C7D2FE" />
           </svg>
-        </div>
-
-        {/* Career Route Map Content */}
-        <div className="relative z-10 w-full min-w-0 md:max-w-[60%]">
-          {/* Section Label */}
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5">
-            <span className="h-2 w-2 rounded-full bg-indigo-300" />
-
-            <span className="text-[11px] font-semibold uppercase tracking-widest text-indigo-100">
-              ISST · Career Management
-            </span>
-          </div>
-
-          {/* Heading */}
-          <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
-            Career Route Map
-          </h1>
-
-          {/* Description */}
-          <p className="mt-2 max-w-xl text-sm leading-relaxed text-indigo-100 sm:text-base">
-            Manage and organize career route map
-          </p>
-
-          {/* Add New Button */}
-          <button
-            type="button"
-            onClick={() => {
-              setEdit(null);
-              setShow(true);
-            }}
-            className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-white px-4 py-2.5 text-sm font-semibold text-[#4338CA] shadow-md transition-all duration-200 hover:bg-indigo-50 active:scale-95"
-          >
-            <Plus size={18} />
-            Add new
-          </button>
-        </div>
-      </div>
+        }
+      />
       <div className="panel">
         <div className="flex flex-wrap justify-between items-center gap-3 mb-5">
           <div className="relative w-full sm:w-80 max-w-full">

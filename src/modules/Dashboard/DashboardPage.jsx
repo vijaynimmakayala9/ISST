@@ -1,3 +1,4 @@
+import SectionHero from "../../components/common/SectionHero";
 import React, { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -31,6 +32,7 @@ const sections = [
   ["education-loans", "Education Loans", Landmark],
   ["admissions", "Admissions", FileCheck2],
   ["placement-trainings", "Placement Trainings", BriefcaseBusiness],
+  ["jobs", "Jobs", BriefcaseBusiness],
 ];
 
 export default function Dashboard() {
@@ -60,66 +62,24 @@ export default function Dashboard() {
 
   return (
     <div className="space-y-7">
-      <section className="relative isolate flex min-h-[200px] w-full items-center overflow-hidden rounded-2xl bg-gradient-to-r from-[#312E81] via-[#4338CA] to-[#6366F1] px-5 py-6 text-white shadow-lg shadow-indigo-200 sm:px-8">
-        {/* Full Width SVG Background Design */}
-        <svg
-          className="pointer-events-none absolute inset-0 -z-10 h-full w-full"
-          viewBox="0 0 1440 240"
-          preserveAspectRatio="none"
-          fill="none"
-          aria-hidden="true"
-        >
-          {/* Top Decorative Wave */}
-          <path
-            d="M700 0C880 170 1080 -30 1440 70V0H700Z"
-            fill="#A5B4FC"
-            fillOpacity="0.15"
-          />
-
-          {/* Bottom Decorative Waves */}
-          <path
-            d="M450 240C700 60 950 280 1180 130C1300 55 1380 100 1440 80V240H450Z"
-            fill="#A5B4FC"
-            fillOpacity="0.16"
-          />
-
-          <path
-            d="M650 240C850 120 1050 260 1220 160C1330 100 1390 145 1440 125V240H650Z"
-            fill="#C7D2FE"
-            fillOpacity="0.15"
-          />
-
-          {/* Decorative Lines */}
-          <path
-            d="M750 0C850 180 1150 20 1440 110"
-            stroke="white"
-            strokeOpacity="0.1"
-            strokeWidth="1.5"
-          />
-
-          <path
-            d="M650 240C850 80 1100 270 1440 120"
-            stroke="white"
-            strokeOpacity="0.12"
-            strokeWidth="1.5"
-          />
-
-          {/* Background Circles */}
-          <circle
-            cx="1280"
-            cy="120"
-            r="110"
-            stroke="white"
-            strokeOpacity="0.1"
-          />
-
-          <circle cx="1280" cy="120" r="90" fill="white" fillOpacity="0.05" />
-
-          <circle cx="80" cy="20" r="130" fill="white" fillOpacity="0.025" />
-        </svg>
-
-        {/* Dashboard SVG Illustration */}
-        <div className="pointer-events-none absolute inset-y-0 right-6 hidden w-[280px] items-center justify-center md:flex lg:right-12 lg:w-[340px]">
+      <SectionHero
+        title={
+          <>
+            Welcome,{" "}
+            <span className="text-indigo-200">
+              {session?.admin?.name || "Administrator"}
+            </span>
+          </>
+        }
+        description="Manage the education resources students use to plan their next step."
+        label="ISST Admin Dashboard"
+        actionLabel={loading ? "Refreshing..." : "Refresh"}
+        onAction={load}
+        actionIcon={
+          <RefreshCw size={16} className={loading ? "animate-spin" : ""} />
+        }
+        actionDisabled={loading}
+        illustration={
           <svg
             viewBox="0 0 340 220"
             className="h-auto max-h-[190px] w-full"
@@ -273,41 +233,8 @@ export default function Dashboard() {
             <circle cx="315" cy="100" r="3" fill="#C7D2FE" />
             <circle cx="138" cy="19" r="3" fill="#A5B4FC" />
           </svg>
-        </div>
-
-        {/* Dashboard Content */}
-        <div className="relative z-10 min-w-0 w-full md:max-w-[60%]">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5">
-            <span className="h-2 w-2 rounded-full bg-indigo-300" />
-
-            <span className="text-[11px] font-semibold uppercase tracking-widest text-indigo-100">
-              ISST Admin Dashboard
-            </span>
-          </div>
-
-          <h1 className="break-words text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl xl:text-4xl">
-            Welcome,{" "}
-            <span className="text-indigo-200">
-              {session?.admin?.name || "Administrator"}
-            </span>
-          </h1>
-
-          <p className="mt-2 max-w-xl text-sm leading-relaxed text-indigo-100 sm:text-base">
-            Manage the education resources students use to plan their next step.
-          </p>
-
-          <button
-            type="button"
-            onClick={load}
-            disabled={loading}
-            className="mt-4 inline-flex items-center gap-2 rounded-lg border border-white/25 bg-white/10 px-4 py-2 text-sm font-semibold text-white backdrop-blur-md transition-all hover:bg-white/25 disabled:cursor-not-allowed disabled:opacity-50"
-          >
-            <RefreshCw size={16} className={loading ? "animate-spin" : ""} />
-
-            {loading ? "Refreshing..." : "Refresh"}
-          </button>
-        </div>
-      </section>
+        }
+      />
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {sections.map(([key, title, Icon]) => (
           <Link

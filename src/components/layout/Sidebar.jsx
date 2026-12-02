@@ -52,6 +52,12 @@ const resources = [
     category: "Placement Categories",
     Icon: BriefcaseBusiness,
   },
+  {
+    path: "jobs",
+    label: "Jobs",
+    category: "Job Categories",
+    Icon: BriefcaseBusiness,
+  },
 ];
 
 const isGuidanceRoute = (pathname) =>
@@ -303,8 +309,11 @@ export default function Sidebar({
         <div
           className={`shrink-0 border-t border-white/70 bg-white/30 p-3 backdrop-blur-sm ${collapsed ? "lg:px-2" : ""}`}
         >
-          <div
-            className={`mb-2 flex items-center gap-2 rounded-xl px-2 py-1.5 ${collapsed ? "lg:justify-center lg:px-0" : ""}`}
+          <NavLink
+            to="/admin/profile"
+            aria-label="Admin profile"
+            onClick={onClose}
+            className={`mb-2 flex items-center gap-2 rounded-xl hover:bg-white/75 focus-visible:ring-2 focus-visible:ring-indigo-400 px-2 py-1.5 ${collapsed ? "lg:justify-center lg:px-0" : ""}`}
           >
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#6366F1] to-[#4338CA] text-sm font-semibold text-white shadow-sm">
               {name.charAt(0).toUpperCase()}
@@ -315,7 +324,7 @@ export default function Sidebar({
               </div>
               <div className="text-[11px] text-slate-500">Administrator</div>
             </div>
-          </div>
+          </NavLink>
           <button
             type="button"
             onClick={onLogout}
