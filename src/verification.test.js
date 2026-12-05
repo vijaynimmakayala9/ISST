@@ -244,9 +244,7 @@ test.each([
   await mount(path);
   expect(container.querySelector("h1").textContent).toBe(heading);
   expect(
-    container
-      .querySelector("h1")
-      .closest("[data-section-hero]"),
+    container.querySelector("h1").closest("[data-section-hero]"),
   ).toBeTruthy();
 });
 
@@ -317,6 +315,29 @@ test("category creation and dependent Admission targets and status payload", asy
   };
   for (const [key, value] of Object.entries(controls))
     await fill(field(key, dialog), value);
+  expect(field("Deadline", dialog).value).toBe("Rolling");
+  const calendar = dialog.querySelector('input[type="date"]');
+  const dateSetter = Object.getOwnPropertyDescriptor(
+    HTMLInputElement.prototype,
+    "value",
+  ).set;
+  await act(async () => {
+    dateSetter.call(calendar, "2027-06-20");
+    calendar.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+  expect(field("Deadline", dialog).value).toBe("2027-06-20");
+  const documentsPicker = dialog.querySelector('input[type="file"]');
+  Object.defineProperty(documentsPicker, "files", {
+    value: [
+      new File(["example"], "marksheet.pdf", { type: "application/pdf" }),
+    ],
+  });
+  await act(async () => {
+    documentsPicker.dispatchEvent(new Event("change", { bubbles: true }));
+  });
+  expect(dialog.querySelector('[aria-label="Document 1"]').value).toBe(
+    "marksheet.pdf",
+  );
   await fill(field("Admission status", dialog), "Closing soon");
   const level = dialog.querySelector('select[aria-label="Education level"]');
   const course = dialog.querySelector('select[aria-label="Course"]');
@@ -335,6 +356,8 @@ test("category creation and dependent Admission targets and status payload", asy
     "/api/admin/admissions/create",
     expect.objectContaining({
       status: "Closing soon",
+      deadline: "2027-06-20",
+      documents: ["marksheet.pdf"],
       courses: ["B.Tech CSE"],
       targets: [{ level: "Degree", course: "Engineering", branch: "CSE" }],
     }),

@@ -99,6 +99,8 @@ export default function AddEditBanner({ item, onClose, onSaved }) {
               Image URL
               <input
                 className="field mt-2"
+                inputMode="url"
+                autoCapitalize="none"
                 value={data.imageUrl ?? ""}
                 onChange={(event) => set("imageUrl", event.target.value)}
               />
@@ -133,7 +135,7 @@ export default function AddEditBanner({ item, onClose, onSaved }) {
           <label className="block text-sm font-medium">
             Banner image (optional)
             <input
-              className="field mt-2"
+              className="field mt-2 file:mr-3 file:rounded-lg file:border-0 file:bg-indigo-100 file:px-3 file:py-1.5 file:text-indigo-800"
               type="file"
               accept="image/*"
               onChange={(e) => setFile(e.target.files?.[0] || null)}

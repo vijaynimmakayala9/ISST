@@ -1,3 +1,4 @@
+import DateTextField from "../../components/common/DateTextField";
 import React, { useState } from "react";
 import { Plus, Trash2, X } from "lucide-react";
 import { entranceExamApi } from "./entranceExamApi";
@@ -216,16 +217,12 @@ export default function AddEditEntranceExam({
                 onChange={(event) => change("mode", event.target.value)}
               />
             </label>
-            <label className="block text-sm font-semibold">
-              Exam date *
-              <input
-                className="field mt-2"
-                type="text"
-                required
-                value={form.examDate ?? ""}
-                onChange={(event) => change("examDate", event.target.value)}
-              />
-            </label>
+            <DateTextField
+              label="Exam date"
+              value={form.examDate}
+              onChange={(value) => change("examDate", value)}
+              required
+            />
             <label className="block text-sm font-semibold">
               Website
               <input

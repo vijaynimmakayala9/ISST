@@ -1,3 +1,5 @@
+import RequiredDocumentsField from "../../components/common/RequiredDocumentsField";
+import DateTextField from "../../components/common/DateTextField";
 import React, { useState } from "react";
 import { Plus, Trash2, X } from "lucide-react";
 import { scholarshipApi } from "./scholarshipApi";
@@ -214,16 +216,12 @@ export default function AddEditScholarship({ levels, item, onClose, onSaved }) {
                 onChange={(event) => change("amount", event.target.value)}
               />
             </label>
-            <label className="block text-sm font-semibold">
-              Deadline *
-              <input
-                className="field mt-2"
-                type="text"
-                required
-                value={form.deadline ?? ""}
-                onChange={(event) => change("deadline", event.target.value)}
-              />
-            </label>
+            <DateTextField
+              label="Deadline"
+              value={form.deadline}
+              onChange={(value) => change("deadline", value)}
+              required
+            />
             <label className="block text-sm font-semibold">
               Application type *
               <select
@@ -331,51 +329,10 @@ export default function AddEditScholarship({ levels, item, onClose, onSaved }) {
               );
             })}
           </section>
-          <fieldset className="space-y-2 rounded-xl border border-indigo-100 p-3">
-            <legend className="px-1 text-sm font-semibold">
-              Required documents
-            </legend>
-            {(form.documents || []).map((value, index) => (
-              <div key={index} className="flex gap-2">
-                <input
-                  className="field"
-                  aria-label={`Document ${index + 1}`}
-                  required
-                  value={value}
-                  onChange={(event) =>
-                    change(
-                      "documents",
-                      form.documents.map((entry, i) =>
-                        i === index ? event.target.value : entry,
-                      ),
-                    )
-                  }
-                />
-                <button
-                  type="button"
-                  className="btn-secondary"
-                  aria-label="Remove document"
-                  onClick={() =>
-                    change(
-                      "documents",
-                      form.documents.filter((_, i) => i !== index),
-                    )
-                  }
-                >
-                  <Trash2 size={16} />
-                </button>
-              </div>
-            ))}
-            <button
-              type="button"
-              className="btn-secondary"
-              onClick={() =>
-                change("documents", [...(form.documents || []), ""])
-              }
-            >
-              <Plus size={16} /> Add document
-            </button>
-          </fieldset>
+          <RequiredDocumentsField
+            documents={form.documents || []}
+            onChange={(documents) => change("documents", documents)}
+          />
           {error && (
             <p
               role="alert"

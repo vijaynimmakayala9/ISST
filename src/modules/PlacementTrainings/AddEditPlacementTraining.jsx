@@ -239,7 +239,7 @@ export default function AddEditPlacementTraining({
             <label className="block text-sm font-semibold">
               Video file (up to 100 MB)
               <input
-                className="field mt-2"
+                className="field mt-2 file:mr-3 file:rounded-lg file:border-0 file:bg-indigo-100 file:px-3 file:py-1.5 file:text-indigo-800"
                 type="file"
                 ref={fileInput}
                 accept=".mp4,.mkv,.mov,.avi,.webm,.flv,.wmv"

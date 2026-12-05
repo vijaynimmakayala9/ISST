@@ -159,6 +159,8 @@ export default function AddEditCareerRoute({ item, onClose, onSaved }) {
               Video URL
               <input
                 className="field mt-2"
+                inputMode="url"
+                autoCapitalize="none"
                 value={data.videoUrl ?? ""}
                 onChange={(event) => set("videoUrl", event.target.value)}
               />
@@ -357,7 +359,7 @@ export default function AddEditCareerRoute({ item, onClose, onSaved }) {
           <label className="block text-sm font-medium">
             Video (optional)
             <input
-              className="field mt-2"
+              className="field mt-2 file:mr-3 file:rounded-lg file:border-0 file:bg-indigo-100 file:px-3 file:py-1.5 file:text-indigo-800"
               type="file"
               accept="video/*"
               onChange={(e) => setFile(e.target.files?.[0] || null)}
